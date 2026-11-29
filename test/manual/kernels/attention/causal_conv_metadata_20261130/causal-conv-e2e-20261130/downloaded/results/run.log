@@ -1,0 +1,132 @@
+20:33:25 Downloading pinned real weights: {'model': 'Qwen/Qwen3.5-0.8B', 'revision': '2fc06364715b967f1860aea9cf38778875588b17'}
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 13 files:   8%|▊         | 1/13 [00:00<00:02,  5.52it/s]Fetching 13 files:  62%|██████▏   | 8/13 [00:00<00:00, 24.98it/s]Fetching 13 files:  92%|█████████▏| 12/13 [00:01<00:00,  6.46it/s]Fetching 13 files: 100%|██████████| 13/13 [00:03<00:00,  3.78it/s]
+20:34:30 Server ready: 00-default-baseline
+20:34:47 00-default-baseline ragged_prefill repeat=0: TTFT=100.97ms, throughput=4460.5 tok/s, selected=8/12
+20:34:48 00-default-baseline uniform repeat=0: TTFT=132.41ms, throughput=3335.4 tok/s, selected=0/15
+20:34:49 00-default-baseline decode_plus_prefill repeat=0: TTFT=99.82ms, throughput=5590.9 tok/s, selected=4/14
+20:34:50 00-default-baseline uniform repeat=1: TTFT=136.12ms, throughput=3315.1 tok/s, selected=0/15
+20:34:52 00-default-baseline decode_plus_prefill repeat=1: TTFT=97.36ms, throughput=5651.5 tok/s, selected=4/14
+20:34:53 00-default-baseline ragged_prefill repeat=1: TTFT=94.36ms, throughput=4568.2 tok/s, selected=8/12
+20:34:54 00-default-baseline uniform repeat=2: TTFT=127.65ms, throughput=3393.9 tok/s, selected=0/15
+20:34:55 00-default-baseline decode_plus_prefill repeat=2: TTFT=96.52ms, throughput=5668.5 tok/s, selected=4/14
+20:34:56 00-default-baseline ragged_prefill repeat=2: TTFT=96.62ms, throughput=4564.6 tok/s, selected=8/12
+20:34:57 00-default-baseline ragged_prefill repeat=3: TTFT=96.92ms, throughput=4531.8 tok/s, selected=8/12
+20:34:58 00-default-baseline decode_plus_prefill repeat=3: TTFT=99.65ms, throughput=5603.7 tok/s, selected=4/14
+20:34:59 00-default-baseline uniform repeat=3: TTFT=130.88ms, throughput=3355.6 tok/s, selected=0/15
+20:35:00 00-default-baseline uniform repeat=4: TTFT=131.35ms, throughput=3336.9 tok/s, selected=0/15
+20:35:01 00-default-baseline ragged_prefill repeat=4: TTFT=97.50ms, throughput=4520.8 tok/s, selected=8/12
+20:35:03 00-default-baseline decode_plus_prefill repeat=4: TTFT=98.58ms, throughput=5625.8 tok/s, selected=4/14
+20:35:37 Server ready: 01-default-vectorized
+20:35:42 01-default-vectorized ragged_prefill repeat=0: TTFT=94.51ms, throughput=4589.0 tok/s, selected=8/12
+20:35:43 01-default-vectorized uniform repeat=0: TTFT=129.54ms, throughput=3370.0 tok/s, selected=0/15
+20:35:44 01-default-vectorized decode_plus_prefill repeat=0: TTFT=96.37ms, throughput=5671.8 tok/s, selected=4/14
+20:35:45 01-default-vectorized uniform repeat=1: TTFT=128.76ms, throughput=3369.2 tok/s, selected=0/15
+20:35:47 01-default-vectorized decode_plus_prefill repeat=1: TTFT=96.08ms, throughput=5678.0 tok/s, selected=4/14
+20:35:48 01-default-vectorized ragged_prefill repeat=1: TTFT=94.53ms, throughput=4586.1 tok/s, selected=8/12
+20:35:49 01-default-vectorized uniform repeat=2: TTFT=128.74ms, throughput=3373.2 tok/s, selected=0/15
+20:35:50 01-default-vectorized decode_plus_prefill repeat=2: TTFT=94.68ms, throughput=5703.6 tok/s, selected=4/14
+20:35:51 01-default-vectorized ragged_prefill repeat=2: TTFT=96.30ms, throughput=4506.0 tok/s, selected=8/13
+20:35:52 01-default-vectorized ragged_prefill repeat=3: TTFT=94.63ms, throughput=4575.3 tok/s, selected=8/12
+20:35:54 01-default-vectorized decode_plus_prefill repeat=3: TTFT=99.11ms, throughput=5581.9 tok/s, selected=4/14
+20:35:55 01-default-vectorized uniform repeat=3: TTFT=129.12ms, throughput=3365.6 tok/s, selected=0/15
+20:35:56 01-default-vectorized uniform repeat=4: TTFT=138.43ms, throughput=3130.2 tok/s, selected=0/16
+20:35:57 01-default-vectorized ragged_prefill repeat=4: TTFT=98.15ms, throughput=4346.0 tok/s, selected=8/13
+20:35:59 01-default-vectorized decode_plus_prefill repeat=4: TTFT=101.69ms, throughput=5497.3 tok/s, selected=4/14
+20:36:32 Server ready: 02-default-vectorized
+20:36:38 02-default-vectorized ragged_prefill repeat=0: TTFT=96.77ms, throughput=4539.3 tok/s, selected=8/12
+20:36:39 02-default-vectorized uniform repeat=0: TTFT=126.78ms, throughput=3397.0 tok/s, selected=0/15
+20:36:40 02-default-vectorized decode_plus_prefill repeat=0: TTFT=97.26ms, throughput=5647.5 tok/s, selected=4/14
+20:36:41 02-default-vectorized uniform repeat=1: TTFT=129.48ms, throughput=3367.8 tok/s, selected=0/15
+20:36:43 02-default-vectorized decode_plus_prefill repeat=1: TTFT=98.82ms, throughput=5616.2 tok/s, selected=4/14
+20:36:44 02-default-vectorized ragged_prefill repeat=1: TTFT=96.06ms, throughput=4555.4 tok/s, selected=8/12
+20:36:45 02-default-vectorized uniform repeat=2: TTFT=129.21ms, throughput=3362.9 tok/s, selected=0/15
+20:36:46 02-default-vectorized decode_plus_prefill repeat=2: TTFT=96.68ms, throughput=5654.9 tok/s, selected=4/14
+20:36:47 02-default-vectorized ragged_prefill repeat=2: TTFT=96.02ms, throughput=4558.0 tok/s, selected=8/12
+20:36:48 02-default-vectorized ragged_prefill repeat=3: TTFT=98.64ms, throughput=4479.3 tok/s, selected=8/12
+20:36:50 02-default-vectorized decode_plus_prefill repeat=3: TTFT=99.30ms, throughput=5609.7 tok/s, selected=4/14
+20:36:51 02-default-vectorized uniform repeat=3: TTFT=128.77ms, throughput=3372.7 tok/s, selected=0/15
+20:36:52 02-default-vectorized uniform repeat=4: TTFT=129.77ms, throughput=2823.2 tok/s, selected=0/15
+20:36:53 02-default-vectorized ragged_prefill repeat=4: TTFT=98.41ms, throughput=4485.6 tok/s, selected=8/12
+20:36:54 02-default-vectorized decode_plus_prefill repeat=4: TTFT=98.07ms, throughput=5630.6 tok/s, selected=4/14
+20:37:28 Server ready: 03-default-baseline
+20:37:34 03-default-baseline ragged_prefill repeat=0: TTFT=98.15ms, throughput=4451.3 tok/s, selected=8/13
+20:37:35 03-default-baseline uniform repeat=0: TTFT=130.63ms, throughput=3343.0 tok/s, selected=0/15
+20:37:36 03-default-baseline decode_plus_prefill repeat=0: TTFT=100.39ms, throughput=5581.1 tok/s, selected=4/14
+20:37:37 03-default-baseline uniform repeat=1: TTFT=133.60ms, throughput=3321.1 tok/s, selected=0/15
+20:37:39 03-default-baseline decode_plus_prefill repeat=1: TTFT=97.54ms, throughput=5625.5 tok/s, selected=4/14
+20:37:40 03-default-baseline ragged_prefill repeat=1: TTFT=93.30ms, throughput=4578.8 tok/s, selected=8/12
+20:37:41 03-default-baseline uniform repeat=2: TTFT=133.07ms, throughput=3312.2 tok/s, selected=0/15
+20:37:42 03-default-baseline decode_plus_prefill repeat=2: TTFT=98.48ms, throughput=5613.9 tok/s, selected=4/14
+20:37:43 03-default-baseline ragged_prefill repeat=2: TTFT=96.14ms, throughput=4554.3 tok/s, selected=8/12
+20:37:44 03-default-baseline ragged_prefill repeat=3: TTFT=98.23ms, throughput=4507.7 tok/s, selected=8/12
+20:37:46 03-default-baseline decode_plus_prefill repeat=3: TTFT=99.11ms, throughput=5599.7 tok/s, selected=4/14
+20:37:47 03-default-baseline uniform repeat=3: TTFT=131.50ms, throughput=3342.6 tok/s, selected=0/15
+20:37:48 03-default-baseline uniform repeat=4: TTFT=130.84ms, throughput=3343.8 tok/s, selected=0/15
+20:37:49 03-default-baseline ragged_prefill repeat=4: TTFT=97.39ms, throughput=4505.5 tok/s, selected=8/12
+20:37:50 03-default-baseline decode_plus_prefill repeat=4: TTFT=97.17ms, throughput=5638.0 tok/s, selected=4/14
+20:38:22 Server ready: 04-eager_mixed-baseline
+20:38:27 04-eager_mixed-baseline ragged_prefill repeat=0: TTFT=92.70ms, throughput=4585.6 tok/s, selected=9/13
+20:38:28 04-eager_mixed-baseline uniform repeat=0: TTFT=120.28ms, throughput=3355.5 tok/s, selected=5/15
+20:38:29 04-eager_mixed-baseline decode_plus_prefill repeat=0: TTFT=104.77ms, throughput=5531.9 tok/s, selected=12/14
+20:38:30 04-eager_mixed-baseline uniform repeat=1: TTFT=121.79ms, throughput=3354.1 tok/s, selected=5/15
+20:38:32 04-eager_mixed-baseline decode_plus_prefill repeat=1: TTFT=105.82ms, throughput=5520.4 tok/s, selected=12/14
+20:38:33 04-eager_mixed-baseline ragged_prefill repeat=1: TTFT=81.82ms, throughput=4614.9 tok/s, selected=13/15
+20:38:34 04-eager_mixed-baseline uniform repeat=2: TTFT=119.83ms, throughput=3348.0 tok/s, selected=5/15
+20:38:35 04-eager_mixed-baseline decode_plus_prefill repeat=2: TTFT=104.55ms, throughput=5541.5 tok/s, selected=12/14
+20:38:36 04-eager_mixed-baseline ragged_prefill repeat=2: TTFT=87.47ms, throughput=4593.8 tok/s, selected=11/14
+20:38:37 04-eager_mixed-baseline ragged_prefill repeat=3: TTFT=88.21ms, throughput=4544.2 tok/s, selected=11/14
+20:38:39 04-eager_mixed-baseline decode_plus_prefill repeat=3: TTFT=104.58ms, throughput=5548.6 tok/s, selected=12/14
+20:38:40 04-eager_mixed-baseline uniform repeat=3: TTFT=124.04ms, throughput=3293.6 tok/s, selected=5/15
+20:38:41 04-eager_mixed-baseline uniform repeat=4: TTFT=119.64ms, throughput=3344.5 tok/s, selected=5/15
+20:38:42 04-eager_mixed-baseline ragged_prefill repeat=4: TTFT=93.83ms, throughput=4417.7 tok/s, selected=9/14
+20:38:44 04-eager_mixed-baseline decode_plus_prefill repeat=4: TTFT=104.46ms, throughput=5490.2 tok/s, selected=12/14
+20:39:15 Server ready: 05-eager_mixed-vectorized
+20:39:20 05-eager_mixed-vectorized ragged_prefill repeat=0: TTFT=90.12ms, throughput=4530.6 tok/s, selected=0/0
+20:39:21 05-eager_mixed-vectorized uniform repeat=0: TTFT=128.74ms, throughput=3299.6 tok/s, selected=0/0
+20:39:23 05-eager_mixed-vectorized decode_plus_prefill repeat=0: TTFT=105.47ms, throughput=5513.9 tok/s, selected=0/0
+20:39:24 05-eager_mixed-vectorized uniform repeat=1: TTFT=120.82ms, throughput=3342.1 tok/s, selected=0/0
+20:39:25 05-eager_mixed-vectorized decode_plus_prefill repeat=1: TTFT=108.52ms, throughput=5459.3 tok/s, selected=0/0
+20:39:26 05-eager_mixed-vectorized ragged_prefill repeat=1: TTFT=95.47ms, throughput=4675.3 tok/s, selected=0/0
+20:39:27 05-eager_mixed-vectorized uniform repeat=2: TTFT=121.60ms, throughput=3341.0 tok/s, selected=0/0
+20:39:29 05-eager_mixed-vectorized decode_plus_prefill repeat=2: TTFT=106.02ms, throughput=5511.5 tok/s, selected=0/0
+20:39:30 05-eager_mixed-vectorized ragged_prefill repeat=2: TTFT=95.09ms, throughput=4547.1 tok/s, selected=0/0
+20:39:31 05-eager_mixed-vectorized ragged_prefill repeat=3: TTFT=95.44ms, throughput=4456.4 tok/s, selected=0/0
+20:39:32 05-eager_mixed-vectorized decode_plus_prefill repeat=3: TTFT=106.93ms, throughput=5488.0 tok/s, selected=0/0
+20:39:33 05-eager_mixed-vectorized uniform repeat=3: TTFT=121.25ms, throughput=3338.5 tok/s, selected=0/0
+20:39:34 05-eager_mixed-vectorized uniform repeat=4: TTFT=123.91ms, throughput=3271.8 tok/s, selected=0/0
+20:39:35 05-eager_mixed-vectorized ragged_prefill repeat=4: TTFT=88.93ms, throughput=4540.3 tok/s, selected=0/0
+20:39:37 05-eager_mixed-vectorized decode_plus_prefill repeat=4: TTFT=106.93ms, throughput=5472.1 tok/s, selected=0/0
+20:40:09 Server ready: 06-eager_mixed-vectorized
+20:40:13 06-eager_mixed-vectorized ragged_prefill repeat=0: TTFT=94.60ms, throughput=4539.7 tok/s, selected=9/13
+20:40:14 06-eager_mixed-vectorized uniform repeat=0: TTFT=121.41ms, throughput=3334.6 tok/s, selected=5/15
+20:40:16 06-eager_mixed-vectorized decode_plus_prefill repeat=0: TTFT=106.72ms, throughput=5501.2 tok/s, selected=12/14
+20:40:17 06-eager_mixed-vectorized uniform repeat=1: TTFT=121.28ms, throughput=3329.1 tok/s, selected=5/15
+20:40:18 06-eager_mixed-vectorized decode_plus_prefill repeat=1: TTFT=105.11ms, throughput=5538.5 tok/s, selected=12/14
+20:40:19 06-eager_mixed-vectorized ragged_prefill repeat=1: TTFT=90.12ms, throughput=4533.3 tok/s, selected=10/14
+20:40:20 06-eager_mixed-vectorized uniform repeat=2: TTFT=129.76ms, throughput=3312.5 tok/s, selected=5/15
+20:40:22 06-eager_mixed-vectorized decode_plus_prefill repeat=2: TTFT=105.52ms, throughput=5499.0 tok/s, selected=12/14
+20:40:23 06-eager_mixed-vectorized ragged_prefill repeat=2: TTFT=88.55ms, throughput=4559.1 tok/s, selected=11/14
+20:40:24 06-eager_mixed-vectorized ragged_prefill repeat=3: TTFT=81.08ms, throughput=4616.0 tok/s, selected=13/15
+20:40:25 06-eager_mixed-vectorized decode_plus_prefill repeat=3: TTFT=103.79ms, throughput=5554.7 tok/s, selected=12/14
+20:40:27 06-eager_mixed-vectorized uniform repeat=3: TTFT=121.41ms, throughput=3313.9 tok/s, selected=5/15
+20:40:28 06-eager_mixed-vectorized uniform repeat=4: TTFT=120.63ms, throughput=3301.5 tok/s, selected=5/15
+20:40:29 06-eager_mixed-vectorized ragged_prefill repeat=4: TTFT=92.16ms, throughput=4582.1 tok/s, selected=9/13
+20:40:30 06-eager_mixed-vectorized decode_plus_prefill repeat=4: TTFT=104.39ms, throughput=5520.4 tok/s, selected=12/14
+20:41:02 Server ready: 07-eager_mixed-baseline
+20:41:07 07-eager_mixed-baseline ragged_prefill repeat=0: TTFT=81.64ms, throughput=4616.9 tok/s, selected=13/15
+20:41:08 07-eager_mixed-baseline uniform repeat=0: TTFT=119.91ms, throughput=3352.1 tok/s, selected=5/15
+20:41:09 07-eager_mixed-baseline decode_plus_prefill repeat=0: TTFT=103.75ms, throughput=5559.4 tok/s, selected=12/14
+20:41:10 07-eager_mixed-baseline uniform repeat=1: TTFT=121.97ms, throughput=3319.0 tok/s, selected=5/15
+20:41:12 07-eager_mixed-baseline decode_plus_prefill repeat=1: TTFT=105.96ms, throughput=5508.7 tok/s, selected=12/14
+20:41:13 07-eager_mixed-baseline ragged_prefill repeat=1: TTFT=92.91ms, throughput=4480.3 tok/s, selected=10/14
+20:41:14 07-eager_mixed-baseline uniform repeat=2: TTFT=132.72ms, throughput=3332.0 tok/s, selected=5/15
+20:41:15 07-eager_mixed-baseline decode_plus_prefill repeat=2: TTFT=103.97ms, throughput=5499.0 tok/s, selected=12/14
+20:41:16 07-eager_mixed-baseline ragged_prefill repeat=2: TTFT=94.12ms, throughput=4554.2 tok/s, selected=9/13
+20:41:17 07-eager_mixed-baseline ragged_prefill repeat=3: TTFT=96.01ms, throughput=4519.4 tok/s, selected=9/13
+20:41:19 07-eager_mixed-baseline decode_plus_prefill repeat=3: TTFT=106.41ms, throughput=5508.5 tok/s, selected=12/14
+20:41:20 07-eager_mixed-baseline uniform repeat=3: TTFT=121.04ms, throughput=3342.4 tok/s, selected=5/15
+20:41:21 07-eager_mixed-baseline uniform repeat=4: TTFT=121.74ms, throughput=3300.6 tok/s, selected=5/15
+20:41:22 07-eager_mixed-baseline ragged_prefill repeat=4: TTFT=88.46ms, throughput=4554.5 tok/s, selected=11/14
+20:41:24 07-eager_mixed-baseline decode_plus_prefill repeat=4: TTFT=107.69ms, throughput=5476.5 tok/s, selected=12/14
+20:41:30 End-to-end experiment complete

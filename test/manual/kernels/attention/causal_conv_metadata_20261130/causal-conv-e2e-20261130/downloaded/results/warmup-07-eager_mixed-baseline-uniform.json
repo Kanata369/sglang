@@ -1,0 +1,15 @@
+{
+  "metrics": {
+    "requests": 96,
+    "duration_s": 1.3359804130159318,
+    "output_tokens": 3072,
+    "output_tokens_per_s": 2299.434909427348,
+    "requests_per_s": 71.85734091960462,
+    "ttft_mean_ms": 312.4880742143432,
+    "ttft_median_ms": 138.12406943179667,
+    "ttft_p95_ms": 694.1547109745443,
+    "ttft_p99_ms": 694.2364739952609,
+    "latency_mean_ms": 442.942518015722,
+    "latency_p95_ms": 740.013518021442
+  }
+}

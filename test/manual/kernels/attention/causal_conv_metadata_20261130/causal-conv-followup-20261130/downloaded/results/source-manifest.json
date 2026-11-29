@@ -1,0 +1,18 @@
+{
+  "commit": "f1016500efcd0f67f5be80ff87bdede6a4025447",
+  "files": {
+    "triton": {
+      "path": "python/sglang/kernels/ops/mamba/causal_conv1d_triton.py",
+      "sha256": "5589b2ebb2fdbd6cfed73f56537b20b53d5a6222a7e8e2dcee2cb4bc3d161aa2"
+    },
+    "metadata": {
+      "path": "python/sglang/srt/layers/attention/linear/gdn_backend.py",
+      "sha256": "3b631c7cf57509f4a473c6005b3af4704ddc068344e172a58704c17aa05347f2"
+    },
+    "wrapper": {
+      "path": "python/sglang/srt/layers/attention/mamba/causal_conv1d.py",
+      "sha256": "dd73f433700978066cee0ccc2acc0bb49a3b222ca854d1e6c2cf1fdac60248ec"
+    }
+  },
+  "scope": "Source-isolated execution of pinned SGLang conv and metadata functions.\n\nNo model, scheduler, full SGLang import, or end-to-end serving claims.\nUnmodified function bodies are extracted by AST source locations, preserving\nTriton's inspectable source. Only the surrounding import/context is supplied.\n"
+}

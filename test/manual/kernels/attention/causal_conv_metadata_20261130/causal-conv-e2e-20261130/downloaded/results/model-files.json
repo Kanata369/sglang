@@ -1,0 +1,57 @@
+{
+  "path": "/root/.cache/huggingface/hub/models--Qwen--Qwen3.5-0.8B/snapshots/2fc06364715b967f1860aea9cf38778875588b17",
+  "files": [
+    {
+      "name": "LICENSE",
+      "bytes": 11544
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "bytes": 50900
+    },
+    {
+      "name": ".gitattributes",
+      "bytes": 1570
+    },
+    {
+      "name": "chat_template.jinja",
+      "bytes": 7755
+    },
+    {
+      "name": "README.md",
+      "bytes": 61705
+    },
+    {
+      "name": "config.json",
+      "bytes": 2907
+    },
+    {
+      "name": "merges.txt",
+      "bytes": 3353259
+    },
+    {
+      "name": "preprocessor_config.json",
+      "bytes": 390
+    },
+    {
+      "name": "video_preprocessor_config.json",
+      "bytes": 385
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 16709
+    },
+    {
+      "name": "vocab.json",
+      "bytes": 6722759
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 12807982
+    },
+    {
+      "name": "model.safetensors-00001-of-00001.safetensors",
+      "bytes": 1746942600
+    }
+  ]
+}

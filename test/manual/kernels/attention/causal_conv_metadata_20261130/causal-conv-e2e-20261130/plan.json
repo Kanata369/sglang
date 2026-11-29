@@ -1,0 +1,14 @@
+{
+  "image": "lmsysorg/sglang@sha256:e053b8831b8cbd7e8dfd32e00c542ce0ab932b7568c6df1815c67946f27c71e4",
+  "image_tag_reference": "nightly-dev-cu13-20261129-888fd080",
+  "source_commit": "888fd08012199b28e89bdee100497439c473fbf9",
+  "disk_gb": 80,
+  "min_cuda": "13.0",
+  "readiness_seconds": 1200,
+  "experiment_seconds": 3600,
+  "python": "/opt/sglang/bin/python",
+  "docker_args": "bash -lc 'mkdir -p /root/.ssh /run/sshd; printf \"%s\\n\" \"$PUBLIC_KEY\" > /root/.ssh/authorized_keys; chmod 700 /root/.ssh; chmod 600 /root/.ssh/authorized_keys; ssh-keygen -A; exec /usr/sbin/sshd -D -e'",
+  "payload": ["experiment.py", "server_entry.py", "instrumentation.py", "gdn_original.py", "gdn_vectorized.py", "model-pin.json", "plan.json", "remote_watchdog.py"],
+  "budget": "One Secure RTX 4090 or A40 at a time, <=90 minutes; delete Pod and its disk after collecting results.",
+  "design": "Real-weight native HTTP streaming serving. Same GPU, same model and fixed prompts; baseline/vectorized ABBA fresh-server arms, with default prefill graph behavior and explicit eager prefill. Record branch selection, wall-clock TTFT and throughput, output token parity. Prefix reuse disabled for the primary paired workload."
+}

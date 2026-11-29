@@ -1,0 +1,6 @@
+{
+  "target": "/sgl-workspace/sglang/python/sglang/srt/layers/attention/linear/gdn_backend.py",
+  "variant": "vectorized",
+  "variant_sha256": "4d35e2bf337819efbfbb680a0ce30377ed4eb5bcd93ff5e382e5cb95a1e3b578",
+  "instrumentation_sha256": "e7f9c0a9265fe2bf60b5fcea5904e0fcb9bdcdb49f927c82a951be680d3b1213"
+}

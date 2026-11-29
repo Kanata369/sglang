@@ -1,0 +1,7 @@
+{
+  "torch": "2.9.1+cu128",
+  "numpy": "2.2.6",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "source_commit": "f1016500efcd0f67f5be80ff87bdede6a4025447",
+  "scope": "Compare eager list building, existing graph-path NumPy logic, GPU prototype.\n\nNo production changes. NumPy _write_pairs is extracted without editing from\nthe pinned GDN CUDA-graph metadata implementation. Allocation and pinned H2D\ncopy are included, so comparison does not require unsafe staging-buffer reuse.\n"
+}

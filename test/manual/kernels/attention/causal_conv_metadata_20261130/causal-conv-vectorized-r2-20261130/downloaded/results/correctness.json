@@ -1,0 +1,58 @@
+[
+  {
+    "total_tokens": 2048,
+    "batch": 8,
+    "kind": "moderate",
+    "method": "vectorized_cpu_table",
+    "table_output_state_exact": true
+  },
+  {
+    "total_tokens": 2048,
+    "batch": 8,
+    "kind": "moderate",
+    "method": "prototype_gpu_table",
+    "table_output_state_exact": true
+  },
+  {
+    "total_tokens": 2048,
+    "batch": 32,
+    "kind": "skewed",
+    "method": "vectorized_cpu_table",
+    "table_output_state_exact": true
+  },
+  {
+    "total_tokens": 2048,
+    "batch": 32,
+    "kind": "skewed",
+    "method": "prototype_gpu_table",
+    "table_output_state_exact": true
+  },
+  {
+    "total_tokens": 8192,
+    "batch": 32,
+    "kind": "moderate",
+    "method": "vectorized_cpu_table",
+    "table_output_state_exact": true
+  },
+  {
+    "total_tokens": 8192,
+    "batch": 32,
+    "kind": "moderate",
+    "method": "prototype_gpu_table",
+    "table_output_state_exact": true
+  },
+  {
+    "total_tokens": 8192,
+    "batch": 128,
+    "kind": "skewed",
+    "method": "vectorized_cpu_table",
+    "table_output_state_exact": true
+  },
+  {
+    "total_tokens": 8192,
+    "batch": 128,
+    "kind": "skewed",
+    "method": "prototype_gpu_table",
+    "table_output_state_exact": true
+  }
+]

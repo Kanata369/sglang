@@ -1,0 +1,2809 @@
+{
+  "complete": {
+    "finished": true,
+    "windows": 120,
+    "parity_checks": 11552,
+    "parity_equal": 10489
+  },
+  "comparisons": [
+    {
+      "mode": "default",
+      "workload": "decode_plus_prefill",
+      "baseline": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 40,
+        "branch_calls": 140,
+        "counter_windows": 10,
+        "missing_counter_windows": 0,
+        "metrics": {
+          "ttft_mean_ms": 98.53105305373902,
+          "ttft_median_ms": 116.47806677501649,
+          "ttft_p95_ms": 122.36036901595071,
+          "latency_mean_ms": 565.0660376806627,
+          "output_tokens_per_s": 5619.8517348472815,
+          "requests_per_s": 54.881364598117976,
+          "duration_s": 1.4576913374476135
+        },
+        "per_server": [
+          {
+            "mode": "default",
+            "workload": "decode_plus_prefill",
+            "variant": "baseline",
+            "tag": "00-default-baseline",
+            "windows": 5,
+            "branch_calls": 70,
+            "branch_selected": 20,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 98.57848991960054,
+              "ttft_median_ms": 115.70868251146749,
+              "ttft_p95_ms": 123.9824730437249,
+              "latency_mean_ms": 564.8906766262371,
+              "output_tokens_per_s": 5625.8045971168,
+              "requests_per_s": 54.93949801871875,
+              "duration_s": 1.456147268996574
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                96.52030087599996,
+                99.8188814817695
+              ],
+              "ttft_median_ms": [
+                113.5030064615421,
+                117.95405147131532
+              ],
+              "ttft_p95_ms": [
+                120.22129795514047,
+                129.7491389559582
+              ],
+              "latency_mean_ms": [
+                561.9525570509722,
+                569.0758254786488
+              ],
+              "output_tokens_per_s": [
+                5590.921222401928,
+                5668.513656737044
+              ],
+              "requests_per_s": [
+                54.59884006251883,
+                55.35657867907269
+              ],
+              "duration_s": [
+                1.445176018984057,
+                1.4652325930073857
+              ]
+            }
+          },
+          {
+            "mode": "default",
+            "workload": "decode_plus_prefill",
+            "variant": "baseline",
+            "tag": "03-default-baseline",
+            "windows": 5,
+            "branch_calls": 70,
+            "branch_selected": 20,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 98.48361618787749,
+              "ttft_median_ms": 117.24745103856549,
+              "ttft_p95_ms": 120.73826498817652,
+              "latency_mean_ms": 565.2413987350883,
+              "output_tokens_per_s": 5613.898872577762,
+              "requests_per_s": 54.8232311775172,
+              "duration_s": 1.459235405898653
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                97.17022299300879,
+                100.39421846013283
+              ],
+              "ttft_median_ms": [
+                113.89927304117009,
+                120.04280352266505
+              ],
+              "ttft_p95_ms": [
+                118.34404594264925,
+                121.27423798665404
+              ],
+              "latency_mean_ms": [
+                564.6283650785335,
+                567.7024685253855
+              ],
+              "output_tokens_per_s": [
+                5581.071768127826,
+                5637.969050537083
+              ],
+              "requests_per_s": [
+                54.5026539856233,
+                55.058291509151196
+              ],
+              "duration_s": [
+                1.4530054930364713,
+                1.4678184299264103
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 0.09628815361519676,
+          "ttft_median_ms": 1.3210800708688035,
+          "ttft_p95_ms": 2.65135523996782,
+          "latency_mean_ms": 0.062067455034236454,
+          "output_tokens_per_s": 0.21185122136255322,
+          "requests_per_s": 0.21185122136255646,
+          "duration_s": 0.2118512213625587
+        }
+      },
+      "vectorized": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 40,
+        "branch_calls": 140,
+        "counter_windows": 10,
+        "missing_counter_windows": 0,
+        "metrics": {
+          "ttft_mean_ms": 97.22176977520576,
+          "ttft_median_ms": 115.07008550688624,
+          "ttft_p95_ms": 120.10550650302321,
+          "latency_mean_ms": 563.2734417915344,
+          "output_tokens_per_s": 5651.195770631288,
+          "requests_per_s": 55.18745869757117,
+          "duration_s": 1.4496240185108036
+        },
+        "per_server": [
+          {
+            "mode": "default",
+            "workload": "decode_plus_prefill",
+            "variant": "vectorized",
+            "tag": "01-default-vectorized",
+            "windows": 5,
+            "branch_calls": 70,
+            "branch_selected": 20,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 96.37206986226374,
+              "ttft_median_ms": 114.70446898601949,
+              "ttft_p95_ms": 118.03699191659689,
+              "latency_mean_ms": 562.31039246195,
+              "output_tokens_per_s": 5671.821032449017,
+              "requests_per_s": 55.38887727000993,
+              "duration_s": 1.4443333019735292
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                94.67873060930287,
+                101.69399277656339
+              ],
+              "ttft_median_ms": [
+                112.81407752539963,
+                115.76695594703779
+              ],
+              "ttft_p95_ms": [
+                117.51468502916396,
+                122.03783600125462
+              ],
+              "latency_mean_ms": [
+                559.0698182684719,
+                575.9130347680184
+              ],
+              "output_tokens_per_s": [
+                5497.297983547693,
+                5703.595880030013
+              ],
+              "requests_per_s": [
+                53.68455062058294,
+                55.69917851591809
+              ],
+              "duration_s": [
+                1.4362868920434266,
+                1.4901866379659623
+              ]
+            }
+          },
+          {
+            "mode": "default",
+            "workload": "decode_plus_prefill",
+            "variant": "vectorized",
+            "tag": "02-default-vectorized",
+            "windows": 5,
+            "branch_calls": 70,
+            "branch_selected": 20,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 98.07146968814777,
+              "ttft_median_ms": 115.435702027753,
+              "ttft_p95_ms": 122.17402108944952,
+              "latency_mean_ms": 564.2364911211189,
+              "output_tokens_per_s": 5630.570508813558,
+              "requests_per_s": 54.986040125132405,
+              "duration_s": 1.454914735048078
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                96.67974916810635,
+                99.30045990040526
+              ],
+              "ttft_median_ms": [
+                114.23109850147739,
+                117.57073551416397
+              ],
+              "ttft_p95_ms": [
+                116.0081970738247,
+                125.07457507308573
+              ],
+              "latency_mean_ms": [
+                562.4636136955814,
+                565.9596422090544
+              ],
+              "output_tokens_per_s": [
+                5609.650233837616,
+                5654.911041891534
+              ],
+              "requests_per_s": [
+                54.781740564820474,
+                55.22374064347201
+              ],
+              "duration_s": [
+                1.4486523199593648,
+                1.4603406020905823
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 1.747962241186668,
+          "ttft_median_ms": 0.6354675400756034,
+          "ttft_p95_ms": 3.4444958381225437,
+          "latency_mean_ms": 0.3419473591800856,
+          "output_tokens_per_s": 0.7299432776658357,
+          "requests_per_s": 0.7299432776658229,
+          "duration_s": 0.7299432776658275
+        }
+      },
+      "ttft_change_pct": -1.3288026849963441,
+      "throughput_change_pct": 0.5577377707253417,
+      "latency_change_pct": -0.31723652981978656
+    },
+    {
+      "mode": "default",
+      "workload": "ragged_prefill",
+      "baseline": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 80,
+        "branch_calls": 121,
+        "counter_windows": 10,
+        "missing_counter_windows": 0,
+        "metrics": {
+          "ttft_mean_ms": 97.15439234105361,
+          "ttft_median_ms": 99.78597454028204,
+          "ttft_p95_ms": 110.36089446861297,
+          "latency_mean_ms": 225.42418269449627,
+          "output_tokens_per_s": 4519.749948150909,
+          "requests_per_s": 141.24218587971592,
+          "duration_s": 0.9062512919772416
+        },
+        "per_server": [
+          {
+            "mode": "default",
+            "workload": "ragged_prefill",
+            "variant": "baseline",
+            "tag": "00-default-baseline",
+            "windows": 5,
+            "branch_calls": 60,
+            "branch_selected": 40,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 96.92038488628896,
+              "ttft_median_ms": 100.21210159175098,
+              "ttft_p95_ms": 111.67630495037884,
+              "latency_mean_ms": 224.63432393305993,
+              "output_tokens_per_s": 4531.823824992402,
+              "requests_per_s": 141.61949453101255,
+              "duration_s": 0.9038303690031171
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                94.36290181020013,
+                100.97492797831364
+              ],
+              "ttft_median_ms": [
+                95.94926855061203,
+                102.21727198222652
+              ],
+              "ttft_p95_ms": [
+                106.26448306720704,
+                116.06050503905863
+              ],
+              "latency_mean_ms": [
+                223.42511364149686,
+                228.7075660433402
+              ],
+              "output_tokens_per_s": [
+                4460.544056436438,
+                4568.168097479776
+              ],
+              "requests_per_s": [
+                139.3920017636387,
+                142.755253046243
+              ],
+              "duration_s": [
+                0.8966395090101287,
+                0.9182736339280382
+              ]
+            }
+          },
+          {
+            "mode": "default",
+            "workload": "ragged_prefill",
+            "variant": "baseline",
+            "tag": "03-default-baseline",
+            "windows": 5,
+            "branch_calls": 61,
+            "branch_selected": 40,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 97.38839979581826,
+              "ttft_median_ms": 99.3598474888131,
+              "ttft_p95_ms": 109.0454839868471,
+              "latency_mean_ms": 226.2140414559326,
+              "output_tokens_per_s": 4507.676071309416,
+              "requests_per_s": 140.86487722841926,
+              "duration_s": 0.9086722149513662
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                93.29627845181676,
+                98.23458949631458
+              ],
+              "ttft_median_ms": [
+                94.72915600053966,
+                104.09245948540047
+              ],
+              "ttft_p95_ms": [
+                104.27916899789125,
+                121.13279197365046
+              ],
+              "latency_mean_ms": [
+                222.50599194285314,
+                229.07101404598507
+              ],
+              "output_tokens_per_s": [
+                4451.313184264767,
+                4578.765700646
+              ],
+              "requests_per_s": [
+                139.10353700827397,
+                143.0864281451875
+              ],
+              "duration_s": [
+                0.8945642270846292,
+                0.9201778959250078
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 0.4817228518978006,
+          "ttft_median_ms": 0.8540820559845668,
+          "ttft_p95_ms": 2.3838343973190135,
+          "latency_mean_ms": 0.7007755352554901,
+          "output_tokens_per_s": 0.5342718946844485,
+          "requests_per_s": 0.5342718946844485,
+          "duration_s": 0.5342718946844485
+        }
+      },
+      "vectorized": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 80,
+        "branch_calls": 122,
+        "counter_windows": 10,
+        "missing_counter_windows": 0,
+        "metrics": {
+          "ttft_mean_ms": 95.69875201077593,
+          "ttft_median_ms": 97.97733172308654,
+          "ttft_p95_ms": 107.93202149216086,
+          "latency_mean_ms": 223.8128452604542,
+          "output_tokens_per_s": 4557.2788801778825,
+          "requests_per_s": 142.41496500555883,
+          "duration_s": 0.8987959325313568
+        },
+        "per_server": [
+          {
+            "mode": "default",
+            "workload": "ragged_prefill",
+            "variant": "vectorized",
+            "tag": "01-default-vectorized",
+            "windows": 5,
+            "branch_calls": 62,
+            "branch_selected": 40,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 94.62793752845755,
+              "ttft_median_ms": 96.39770694775507,
+              "ttft_p95_ms": 105.4668800206855,
+              "latency_mean_ms": 222.8921070409342,
+              "output_tokens_per_s": 4575.25364658677,
+              "requests_per_s": 142.97667645583655,
+              "duration_s": 0.8952509120572358
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                94.50616039157467,
+                98.14696655303123
+              ],
+              "ttft_median_ms": [
+                96.01333795581013,
+                104.97989907162264
+              ],
+              "ttft_p95_ms": [
+                105.33486399799585,
+                121.54388090129942
+              ],
+              "latency_mean_ms": [
+                222.2035611530373,
+                234.72661660161975
+              ],
+              "output_tokens_per_s": [
+                4346.0330162966575,
+                4588.950202661603
+              ],
+              "requests_per_s": [
+                135.81353175927055,
+                143.4046938331751
+              ],
+              "duration_s": [
+                0.8925788729684427,
+                0.9424686799757183
+              ]
+            }
+          },
+          {
+            "mode": "default",
+            "workload": "ragged_prefill",
+            "variant": "vectorized",
+            "tag": "02-default-vectorized",
+            "windows": 5,
+            "branch_calls": 60,
+            "branch_selected": 40,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 96.76956649309432,
+              "ttft_median_ms": 99.556956498418,
+              "ttft_p95_ms": 110.39716296363622,
+              "latency_mean_ms": 224.7335834799742,
+              "output_tokens_per_s": 4539.304113768994,
+              "requests_per_s": 141.85325355528107,
+              "duration_s": 0.9023409530054778
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                96.02135330533201,
+                98.63524961838266
+              ],
+              "ttft_median_ms": [
+                97.13589301100001,
+                101.82742349570617
+              ],
+              "ttft_p95_ms": [
+                107.22487897146493,
+                113.57921408489347
+              ],
+              "latency_mean_ms": [
+                223.85334937189327,
+                227.87763492124213
+              ],
+              "output_tokens_per_s": [
+                4479.282584650519,
+                4558.004844834827
+              ],
+              "requests_per_s": [
+                139.97758077032873,
+                142.43765140108835
+              ],
+              "duration_s": [
+                0.8986387990880758,
+                0.9144321490311995
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 2.2378859908179503,
+          "ttft_median_ms": 3.2244698800248264,
+          "ttft_p95_ms": 4.567952007930116,
+          "latency_mean_ms": 0.8227751346876571,
+          "output_tokens_per_s": 0.7888376762313092,
+          "requests_per_s": 0.7888376762313092,
+          "duration_s": 0.7888376762313168
+        }
+      },
+      "ttft_change_pct": -1.4982753689279926,
+      "throughput_change_pct": 0.830332041760995,
+      "latency_change_pct": -0.714802384900215
+    },
+    {
+      "mode": "default",
+      "workload": "uniform",
+      "baseline": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 0,
+        "branch_calls": 150,
+        "counter_windows": 10,
+        "missing_counter_windows": 0,
+        "metrics": {
+          "ttft_mean_ms": 131.42341657840007,
+          "ttft_median_ms": 124.55085123656318,
+          "ttft_p95_ms": 186.97122554294765,
+          "latency_mean_ms": 305.4761518178566,
+          "output_tokens_per_s": 3339.7341456523664,
+          "requests_per_s": 104.36669205163645,
+          "duration_s": 0.9198343534953892
+        },
+        "per_server": [
+          {
+            "mode": "default",
+            "workload": "uniform",
+            "variant": "baseline",
+            "tag": "00-default-baseline",
+            "windows": 5,
+            "branch_calls": 75,
+            "branch_selected": 0,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 131.348751958285,
+              "ttft_median_ms": 126.47286645369604,
+              "ttft_p95_ms": 187.2310061007738,
+              "latency_mean_ms": 305.77851124326116,
+              "output_tokens_per_s": 3336.9087103290826,
+              "requests_per_s": 104.27839719778383,
+              "duration_s": 0.9206125389318913
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                127.65370355797738,
+                136.11998216098678
+              ],
+              "ttft_median_ms": [
+                119.18566602980718,
+                132.80420855153352
+              ],
+              "ttft_p95_ms": [
+                180.60237797908485,
+                188.43343493063003
+              ],
+              "latency_mean_ms": [
+                300.66462658457266,
+                307.82894687581575
+              ],
+              "output_tokens_per_s": [
+                3315.1080374663215,
+                3393.9019176561533
+              ],
+              "requests_per_s": [
+                103.59712617082255,
+                106.05943492675479
+              ],
+              "duration_s": [
+                0.9051528519485146,
+                0.9266666320618242
+              ]
+            }
+          },
+          {
+            "mode": "default",
+            "workload": "uniform",
+            "variant": "baseline",
+            "tag": "03-default-baseline",
+            "windows": 5,
+            "branch_calls": 75,
+            "branch_selected": 0,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 131.49808119851514,
+              "ttft_median_ms": 122.62883601943031,
+              "ttft_p95_ms": 186.7114449851215,
+              "latency_mean_ms": 305.173792392452,
+              "output_tokens_per_s": 3342.5595809756496,
+              "requests_per_s": 104.45498690548905,
+              "duration_s": 0.9190561680588871
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                130.63349245324693,
+                133.6043046976556
+              ],
+              "ttft_median_ms": [
+                120.75298751005903,
+                126.59657251788303
+              ],
+              "ttft_p95_ms": [
+                182.55490891169757,
+                187.33347801025957
+              ],
+              "latency_mean_ms": [
+                304.8597244135938,
+                307.7604630355684
+              ],
+              "output_tokens_per_s": [
+                3312.1643980097347,
+                3343.8207285469184
+              ],
+              "requests_per_s": [
+                103.50513743780421,
+                104.4943977670912
+              ],
+              "duration_s": [
+                0.9187095389934257,
+                0.9274901939788833
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 0.113624530633826,
+          "ttft_median_ms": 3.086314060563625,
+          "ttft_p95_ms": 0.2778829277839753,
+          "latency_mean_ms": 0.19795943061693388,
+          "output_tokens_per_s": 0.16920121183667416,
+          "requests_per_s": 0.16920121183667416,
+          "duration_s": 0.16920121183667006
+        }
+      },
+      "vectorized": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 0,
+        "branch_calls": 151,
+        "counter_windows": 10,
+        "missing_counter_windows": 0,
+        "metrics": {
+          "ttft_mean_ms": 129.16556990179137,
+          "ttft_median_ms": 120.64294898300432,
+          "ttft_p95_ms": 182.21016495954245,
+          "latency_mean_ms": 302.72751347729354,
+          "output_tokens_per_s": 3368.4741653442015,
+          "requests_per_s": 105.2648176670063,
+          "duration_s": 0.9119856580509804
+        },
+        "per_server": [
+          {
+            "mode": "default",
+            "workload": "uniform",
+            "variant": "vectorized",
+            "tag": "01-default-vectorized",
+            "windows": 5,
+            "branch_calls": 76,
+            "branch_selected": 0,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 129.11648865459333,
+              "ttft_median_ms": 120.59799249982461,
+              "ttft_p95_ms": 181.9341389928013,
+              "latency_mean_ms": 302.7572203051629,
+              "output_tokens_per_s": 3369.1625821031553,
+              "requests_per_s": 105.2863306907236,
+              "duration_s": 0.9117992750834674
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                128.74282357491515,
+                138.4340932017949
+              ],
+              "ttft_median_ms": [
+                118.21822647470981,
+                139.1945059876889
+              ],
+              "ttft_p95_ms": [
+                180.1271989243105,
+                231.55663500074297
+              ],
+              "latency_mean_ms": [
+                302.3723645674181,
+                326.12633226259885
+              ],
+              "output_tokens_per_s": [
+                3130.2144668878177,
+                3373.2145088551715
+              ],
+              "requests_per_s": [
+                97.8192020902443,
+                105.41295340172411
+              ],
+              "duration_s": [
+                0.9107040159869939,
+                0.9814024030929431
+              ]
+            }
+          },
+          {
+            "mode": "default",
+            "workload": "uniform",
+            "variant": "vectorized",
+            "tag": "02-default-vectorized",
+            "windows": 5,
+            "branch_calls": 75,
+            "branch_selected": 0,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 129.21465114898942,
+              "ttft_median_ms": 120.68790546618402,
+              "ttft_p95_ms": 182.4861909262836,
+              "latency_mean_ms": 302.6978066494242,
+              "output_tokens_per_s": 3367.7857485852473,
+              "requests_per_s": 105.24330464328898,
+              "duration_s": 0.9121720410184935
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                126.77727777433272,
+                129.76891910633034
+              ],
+              "ttft_median_ms": [
+                117.16695554787293,
+                123.2237285003066
+              ],
+              "ttft_p95_ms": [
+                179.563203942962,
+                183.71415801811963
+              ],
+              "latency_mean_ms": [
+                300.2425028777604,
+                304.19093575619627
+              ],
+              "output_tokens_per_s": [
+                2823.242533268876,
+                3397.0194941630707
+              ],
+              "requests_per_s": [
+                88.22632916465237,
+                106.15685919259596
+              ],
+              "duration_s": [
+                0.9043221580795944,
+                1.0881105550797656
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 0.07599741515539195,
+          "ttft_median_ms": 0.0745281569435718,
+          "ttft_p95_ms": 0.3029753765959576,
+          "latency_mean_ms": 0.01962611691822686,
+          "output_tokens_per_s": 0.040874100566754286,
+          "requests_per_s": 0.040874100566754286,
+          "duration_s": 0.04087410056675161
+        }
+      },
+      "ttft_change_pct": -1.7179942017880645,
+      "throughput_change_pct": 0.8605481286361849,
+      "latency_change_pct": -0.8997881910604799
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "decode_plus_prefill",
+      "baseline": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 120,
+        "branch_calls": 140,
+        "counter_windows": 10,
+        "missing_counter_windows": 0,
+        "metrics": {
+          "ttft_mean_ms": 105.27377108883229,
+          "ttft_median_ms": 118.6193515022751,
+          "ttft_p95_ms": 128.8755050045438,
+          "latency_mean_ms": 571.8544543065946,
+          "output_tokens_per_s": 5520.196610034053,
+          "requests_per_s": 53.9081700198638,
+          "duration_s": 1.4840118230204098
+        },
+        "per_server": [
+          {
+            "mode": "eager_mixed",
+            "workload": "decode_plus_prefill",
+            "variant": "baseline",
+            "tag": "04-eager_mixed-baseline",
+            "windows": 5,
+            "branch_calls": 70,
+            "branch_selected": 60,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 104.58437080087606,
+              "ttft_median_ms": 117.86863254383206,
+              "ttft_p95_ms": 128.55835200753063,
+              "latency_mean_ms": 570.3068617163808,
+              "output_tokens_per_s": 5531.933767633208,
+              "requests_per_s": 54.022790699543044,
+              "duration_s": 1.4808564860140905
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                104.46035839850083,
+                105.8186591064441
+              ],
+              "ttft_median_ms": [
+                117.49004403827712,
+                119.67908299993724
+              ],
+              "ttft_p95_ms": [
+                126.93514593411237,
+                131.2836300348863
+              ],
+              "latency_mean_ms": [
+                569.3333385279402,
+                572.9956346869585
+              ],
+              "output_tokens_per_s": [
+                5490.184361907938,
+                5548.599043014034
+              ],
+              "requests_per_s": [
+                53.61508165925721,
+                54.18553752943393
+              ],
+              "duration_s": [
+                1.476408718037419,
+                1.492117470013909
+              ]
+            }
+          },
+          {
+            "mode": "eager_mixed",
+            "workload": "decode_plus_prefill",
+            "variant": "baseline",
+            "tag": "07-eager_mixed-baseline",
+            "windows": 5,
+            "branch_calls": 70,
+            "branch_selected": 60,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 105.96317137678852,
+              "ttft_median_ms": 119.37007046071813,
+              "ttft_p95_ms": 129.192658001557,
+              "latency_mean_ms": 573.4020468968083,
+              "output_tokens_per_s": 5508.459452434899,
+              "requests_per_s": 53.79354934018456,
+              "duration_s": 1.487167160026729
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                103.74506003427086,
+                107.69087060325546
+              ],
+              "ttft_median_ms": [
+                118.10687294928357,
+                120.60742051107809
+              ],
+              "ttft_p95_ms": [
+                126.41540402546525,
+                134.24827402923256
+              ],
+              "latency_mean_ms": [
+                568.6412622017087,
+                575.0274590682238
+              ],
+              "output_tokens_per_s": [
+                5476.493007051249,
+                5559.406682419022
+              ],
+              "requests_per_s": [
+                53.481377021984855,
+                54.291080882998266
+              ],
+              "duration_s": [
+                1.4735385389067233,
+                1.4958477970212698
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 1.3097284932910807,
+          "ttft_median_ms": 1.2657613600739204,
+          "ttft_p95_ms": 0.4921850696173792,
+          "latency_mean_ms": 0.5412540126456813,
+          "output_tokens_per_s": 0.42524418705739775,
+          "requests_per_s": 0.4252441870573846,
+          "duration_s": 0.42524418705738554
+        }
+      },
+      "vectorized": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 60,
+        "branch_calls": 70,
+        "counter_windows": 5,
+        "missing_counter_windows": 5,
+        "metrics": {
+          "ttft_mean_ms": 106.02049523949972,
+          "ttft_median_ms": 119.6218817785848,
+          "ttft_p95_ms": 129.86271153204143,
+          "latency_mean_ms": 572.7302545739803,
+          "output_tokens_per_s": 5504.173724795348,
+          "requests_per_s": 53.75169653120457,
+          "duration_s": 1.4883380209794268
+        },
+        "per_server": [
+          {
+            "mode": "eager_mixed",
+            "workload": "decode_plus_prefill",
+            "variant": "vectorized",
+            "tag": "05-eager_mixed-vectorized",
+            "windows": 5,
+            "branch_calls": 0,
+            "branch_selected": 0,
+            "counter_windows": 0,
+            "missing_counter_windows": 5,
+            "medians": {
+              "ttft_mean_ms": 106.93097178009339,
+              "ttft_median_ms": 120.0386865530163,
+              "ttft_p95_ms": 131.08161103446037,
+              "latency_mean_ms": 573.7258685825509,
+              "output_tokens_per_s": 5487.966368586638,
+              "requests_per_s": 53.593421568228884,
+              "duration_s": 1.4927205179119483
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                105.46516525064362,
+                108.51565081538865
+              ],
+              "ttft_median_ms": [
+                117.47238098178059,
+                120.88048103032634
+              ],
+              "ttft_p95_ms": [
+                129.95697697624564,
+                134.01061994954944
+              ],
+              "latency_mean_ms": [
+                572.3056496295612,
+                575.623385309882
+              ],
+              "output_tokens_per_s": [
+                5459.309883717034,
+                5513.895241861188
+              ],
+              "requests_per_s": [
+                53.31357308317416,
+                53.846633221300664
+              ],
+              "duration_s": [
+                1.4857010589912534,
+                1.5005559630226344
+              ]
+            }
+          },
+          {
+            "mode": "eager_mixed",
+            "workload": "decode_plus_prefill",
+            "variant": "vectorized",
+            "tag": "06-eager_mixed-vectorized",
+            "windows": 5,
+            "branch_calls": 70,
+            "branch_selected": 60,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 105.11001869890606,
+              "ttft_median_ms": 119.20507700415328,
+              "ttft_p95_ms": 128.6438120296225,
+              "latency_mean_ms": 571.7346405654098,
+              "output_tokens_per_s": 5520.381081004059,
+              "requests_per_s": 53.90997149418026,
+              "duration_s": 1.4839555240469053
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                103.79233771964209,
+                106.72213417710736
+              ],
+              "ttft_median_ms": [
+                117.03187698731199,
+                121.16122094448656
+              ],
+              "ttft_p95_ms": [
+                126.76560797262937,
+                129.2780680814758
+              ],
+              "latency_mean_ms": [
+                569.0798883748357,
+                574.2406681703869
+              ],
+              "output_tokens_per_s": [
+                5498.979844269722,
+                5554.704878004675
+              ],
+              "requests_per_s": [
+                53.7009750416965,
+                54.245164824264414
+              ],
+              "duration_s": [
+                1.474785822094418,
+                1.4897308649960905
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 1.717548175071059,
+          "ttft_median_ms": 0.696870452519716,
+          "ttft_p95_ms": 1.8772124623598243,
+          "latency_mean_ms": 0.3476729230276592,
+          "output_tokens_per_s": 0.5889115067607315,
+          "requests_per_s": 0.5889115067607413,
+          "duration_s": 0.5889115067607402
+        }
+      },
+      "ttft_change_pct": 0.7093164260614682,
+      "throughput_change_pct": -0.29025932173467606,
+      "latency_change_pct": 0.1531509041837742
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "ragged_prefill",
+      "baseline": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 105,
+        "branch_calls": 139,
+        "counter_windows": 10,
+        "missing_counter_windows": 0,
+        "metrics": {
+          "ttft_mean_ms": 90.56146275543142,
+          "ttft_median_ms": 94.27309798775241,
+          "ttft_p95_ms": 111.7561444407329,
+          "latency_mean_ms": 222.58183012354493,
+          "output_tokens_per_s": 4569.898475160951,
+          "requests_per_s": 142.80932734877973,
+          "duration_s": 0.8963106235023588
+        },
+        "per_server": [
+          {
+            "mode": "eager_mixed",
+            "workload": "ragged_prefill",
+            "variant": "baseline",
+            "tag": "04-eager_mixed-baseline",
+            "windows": 5,
+            "branch_calls": 70,
+            "branch_selected": 53,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 88.21334564981953,
+              "ttft_median_ms": 93.90283050015569,
+              "ttft_p95_ms": 110.15536997001618,
+              "latency_mean_ms": 221.8033210710928,
+              "output_tokens_per_s": 4585.631993106002,
+              "requests_per_s": 143.30099978456255,
+              "duration_s": 0.8932247520424426
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                81.81766558755044,
+                93.82509628630942
+              ],
+              "ttft_median_ms": [
+                75.45999402645975,
+                100.51002446562052
+              ],
+              "ttft_p95_ms": [
+                108.73347998131067,
+                114.04974409379065
+              ],
+              "latency_mean_ms": [
+                220.47358960844576,
+                230.4617075360511
+              ],
+              "output_tokens_per_s": [
+                4417.746301014901,
+                4614.851475430363
+              ],
+              "requests_per_s": [
+                138.05457190671567,
+                144.21410860719885
+              ],
+              "duration_s": [
+                0.8875691930297762,
+                0.9271695839706808
+              ]
+            }
+          },
+          {
+            "mode": "eager_mixed",
+            "workload": "ragged_prefill",
+            "variant": "baseline",
+            "tag": "07-eager_mixed-baseline",
+            "windows": 5,
+            "branch_calls": 69,
+            "branch_selected": 52,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 92.90957986104331,
+              "ttft_median_ms": 94.64336547534913,
+              "ttft_p95_ms": 113.35691891144961,
+              "latency_mean_ms": 223.36033917599707,
+              "output_tokens_per_s": 4554.1649572159,
+              "requests_per_s": 142.3176549129969,
+              "duration_s": 0.899396494962275
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                81.64327865415544,
+                96.01189058230375
+              ],
+              "ttft_median_ms": [
+                71.69085403438658,
+                97.49589598504826
+              ],
+              "ttft_p95_ms": [
+                108.43837901484221,
+                135.0445740390569
+              ],
+              "latency_mean_ms": [
+                220.33410595668101,
+                227.18477019861893
+              ],
+              "output_tokens_per_s": [
+                4480.347105326833,
+                4616.948806009514
+              ],
+              "requests_per_s": [
+                140.01084704146353,
+                144.2796501877973
+              ],
+              "duration_s": [
+                0.8871659990400076,
+                0.9142148819519207
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 5.185687232003246,
+          "ttft_median_ms": 0.7855209927328879,
+          "ttft_p95_ms": 2.864763237363912,
+          "latency_mean_ms": 0.6995261491200985,
+          "output_tokens_per_s": 0.6885718809977053,
+          "requests_per_s": 0.6885718809977053,
+          "duration_s": 0.688571880997707
+        }
+      },
+      "vectorized": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 52,
+        "branch_calls": 69,
+        "counter_windows": 5,
+        "missing_counter_windows": 5,
+        "metrics": {
+          "ttft_mean_ms": 92.60891729172727,
+          "ttft_median_ms": 93.862234527478,
+          "ttft_p95_ms": 112.41961497580633,
+          "latency_mean_ms": 223.7994817451181,
+          "output_tokens_per_s": 4549.690303776763,
+          "requests_per_s": 142.17782199302385,
+          "duration_s": 0.9002848975360394
+        },
+        "per_server": [
+          {
+            "mode": "eager_mixed",
+            "workload": "ragged_prefill",
+            "variant": "vectorized",
+            "tag": "05-eager_mixed-vectorized",
+            "windows": 5,
+            "branch_calls": 0,
+            "branch_selected": 0,
+            "counter_windows": 0,
+            "missing_counter_windows": 5,
+            "medians": {
+              "ttft_mean_ms": 95.09472083209403,
+              "ttft_median_ms": 94.53044453402981,
+              "ttft_p95_ms": 112.8579149954021,
+              "latency_mean_ms": 224.11160528827168,
+              "output_tokens_per_s": 4540.2944896789595,
+              "requests_per_s": 141.88420280246748,
+              "duration_s": 0.9021441250806674
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                88.92819421726017,
+                95.46623439837276
+              ],
+              "ttft_median_ms": [
+                92.33632049290463,
+                95.89414449874312
+              ],
+              "ttft_p95_ms": [
+                108.78976597450674,
+                122.0247409073636
+              ],
+              "latency_mean_ms": [
+                218.0255168777876,
+                228.2269500710754
+              ],
+              "output_tokens_per_s": [
+                4456.447291943472,
+                4675.278156008027
+              ],
+              "requests_per_s": [
+                139.2639778732335,
+                146.10244237525083
+              ],
+              "duration_s": [
+                0.8760976060293615,
+                0.9191177930915728
+              ]
+            }
+          },
+          {
+            "mode": "eager_mixed",
+            "workload": "ragged_prefill",
+            "variant": "vectorized",
+            "tag": "06-eager_mixed-vectorized",
+            "windows": 5,
+            "branch_calls": 69,
+            "branch_selected": 52,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 90.1231137513605,
+              "ttft_median_ms": 93.19402452092618,
+              "ttft_p95_ms": 111.98131495621055,
+              "latency_mean_ms": 223.48735820196453,
+              "output_tokens_per_s": 4559.086117874567,
+              "requests_per_s": 142.47144118358023,
+              "duration_s": 0.8984256699914113
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                81.08498156889254,
+                94.59528598472389
+              ],
+              "ttft_median_ms": [
+                70.44691196642816,
+                95.38936597527936
+              ],
+              "ttft_p95_ms": [
+                109.88032491877675,
+                119.80338604189456
+              ],
+              "latency_mean_ms": [
+                220.37809282574017,
+                224.50401770493045
+              ],
+              "output_tokens_per_s": [
+                4533.257259976212,
+                4616.006900356697
+              ],
+              "requests_per_s": [
+                141.6642893742566,
+                144.25021563614678
+              ],
+              "duration_s": [
+                0.8873470270773396,
+                0.9035445740446448
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 5.368389163942458,
+          "ttft_median_ms": 1.4238101402885306,
+          "ttft_p95_ms": 0.7797571975141491,
+          "latency_mean_ms": 0.2789314262211277,
+          "output_tokens_per_s": 0.4130309304791251,
+          "requests_per_s": 0.4130309304791251,
+          "duration_s": 0.41303093047912803
+        }
+      },
+      "ttft_change_pct": 2.260845258015731,
+      "throughput_change_pct": -0.4422017577420334,
+      "latency_change_pct": 0.5470579610641568
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "uniform",
+      "baseline": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 50,
+        "branch_calls": 150,
+        "counter_windows": 10,
+        "missing_counter_windows": 0,
+        "metrics": {
+          "ttft_mean_ms": 121.01191806323186,
+          "ttft_median_ms": 106.97364652878605,
+          "ttft_p95_ms": 198.74105550115928,
+          "latency_mean_ms": 304.29059883924003,
+          "output_tokens_per_s": 3340.0157856106052,
+          "requests_per_s": 104.37549330033141,
+          "duration_s": 0.919761381985154
+        },
+        "per_server": [
+          {
+            "mode": "eager_mixed",
+            "workload": "uniform",
+            "variant": "baseline",
+            "tag": "04-eager_mixed-baseline",
+            "windows": 5,
+            "branch_calls": 75,
+            "branch_selected": 25,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 120.28442416461378,
+              "ttft_median_ms": 106.862060027197,
+              "ttft_p95_ms": 199.78270400315523,
+              "latency_mean_ms": 303.5389095324111,
+              "output_tokens_per_s": 3347.9955009247474,
+              "requests_per_s": 104.62485940389836,
+              "duration_s": 0.9175639570457861
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                119.64281345717609,
+                124.04239607106622
+              ],
+              "ttft_median_ms": [
+                106.66752647375688,
+                107.40814649034292
+              ],
+              "ttft_p95_ms": [
+                198.2337370282039,
+                204.927837010473
+              ],
+              "latency_mean_ms": [
+                302.9310656384041,
+                308.288491480198
+              ],
+              "output_tokens_per_s": [
+                3293.5720421069905,
+                3355.4517423150805
+              ],
+              "requests_per_s": [
+                102.92412631584345,
+                104.85786694734627
+              ],
+              "duration_s": [
+                0.9155250129988417,
+                0.932725916034542
+              ]
+            }
+          },
+          {
+            "mode": "eager_mixed",
+            "workload": "uniform",
+            "variant": "baseline",
+            "tag": "07-eager_mixed-baseline",
+            "windows": 5,
+            "branch_calls": 75,
+            "branch_selected": 25,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 121.73941196184994,
+              "ttft_median_ms": 107.0852330303751,
+              "ttft_p95_ms": 197.69940699916333,
+              "latency_mean_ms": 305.04228814606904,
+              "output_tokens_per_s": 3332.0360702964635,
+              "requests_per_s": 104.12612719676449,
+              "duration_s": 0.9219588069245219
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                119.91483167488089,
+                132.7234879330111
+              ],
+              "ttft_median_ms": [
+                106.60725849447772,
+                137.5164475175552
+              ],
+              "ttft_p95_ms": [
+                196.90614298451692,
+                201.07726496644318
+              ],
+              "latency_mean_ms": [
+                303.2851309738665,
+                307.99630014128826
+              ],
+              "output_tokens_per_s": [
+                3300.5566000792687,
+                3352.1261469868477
+              ],
+              "requests_per_s": [
+                103.14239375247715,
+                104.75394209333899
+              ],
+              "duration_s": [
+                0.9164332919754088,
+                0.9307521040318534
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 1.2023508266978202,
+          "ttft_median_ms": 0.2086242831013853,
+          "ttft_p95_ms": 1.0482469254973588,
+          "latency_mean_ms": 0.4940601580833619,
+          "output_tokens_per_s": 0.4778250060086528,
+          "requests_per_s": 0.4778250060086528,
+          "duration_s": 0.47782500600865396
+        }
+      },
+      "vectorized": {
+        "servers": 2,
+        "measured_windows": 10,
+        "branch_selected": 25,
+        "branch_calls": 75,
+        "counter_windows": 5,
+        "missing_counter_windows": 5,
+        "metrics": {
+          "ttft_mean_ms": 121.50510231792092,
+          "ttft_median_ms": 108.1078555143904,
+          "ttft_p95_ms": 198.7168699852191,
+          "latency_mean_ms": 305.5695264301903,
+          "output_tokens_per_s": 3326.215727973383,
+          "requests_per_s": 103.94424149916821,
+          "duration_s": 0.9235847480013035
+        },
+        "per_server": [
+          {
+            "mode": "eager_mixed",
+            "workload": "uniform",
+            "variant": "vectorized",
+            "tag": "05-eager_mixed-vectorized",
+            "windows": 5,
+            "branch_calls": 0,
+            "branch_selected": 0,
+            "counter_windows": 0,
+            "missing_counter_windows": 5,
+            "medians": {
+              "ttft_mean_ms": 121.6028182983185,
+              "ttft_median_ms": 107.54161147633567,
+              "ttft_p95_ms": 197.9870250215754,
+              "latency_mean_ms": 304.4621279174559,
+              "output_tokens_per_s": 3338.531306317858,
+              "requests_per_s": 104.32910332243306,
+              "duration_s": 0.9201651019975543
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                120.82478338197689,
+                128.7421524442228
+              ],
+              "ttft_median_ms": [
+                106.60860600182787,
+                125.9725849959068
+              ],
+              "ttft_p95_ms": [
+                197.72698904853314,
+                205.53824794478714
+              ],
+              "latency_mean_ms": [
+                304.1003728309685,
+                310.65895487578626
+              ],
+              "output_tokens_per_s": [
+                3271.7930922918845,
+                3342.1002030454865
+              ],
+              "requests_per_s": [
+                102.24353413412139,
+                104.44063134517145
+              ],
+              "duration_s": [
+                0.9191824940498918,
+                0.938934679958038
+              ]
+            }
+          },
+          {
+            "mode": "eager_mixed",
+            "workload": "uniform",
+            "variant": "vectorized",
+            "tag": "06-eager_mixed-vectorized",
+            "windows": 5,
+            "branch_calls": 75,
+            "branch_selected": 25,
+            "counter_windows": 5,
+            "missing_counter_windows": 0,
+            "medians": {
+              "ttft_mean_ms": 121.40738633752335,
+              "ttft_median_ms": 108.67409955244511,
+              "ttft_p95_ms": 199.4467149488628,
+              "latency_mean_ms": 306.6769249429247,
+              "output_tokens_per_s": 3313.9001496289084,
+              "requests_per_s": 103.55937967590339,
+              "duration_s": 0.9270043940050527
+            },
+            "window_ranges": {
+              "ttft_mean_ms": [
+                120.62792522313732,
+                129.75523065809588
+              ],
+              "ttft_median_ms": [
+                106.8620394798927,
+                125.06949598900974
+              ],
+              "ttft_p95_ms": [
+                197.76240398641676,
+                206.84532402083278
+              ],
+              "latency_mean_ms": [
+                304.57697841969394,
+                307.5525584778613
+              ],
+              "output_tokens_per_s": [
+                3301.4661779756525,
+                3334.5859814575247
+              ],
+              "requests_per_s": [
+                103.17081806173914,
+                104.20581192054765
+              ],
+              "duration_s": [
+                0.9212537979474291,
+                0.9304956750711426
+              ]
+            }
+          }
+        ],
+        "server_spread_pct": {
+          "ttft_mean_ms": 0.16084259596259204,
+          "ttft_median_ms": 1.0475539180024638,
+          "ttft_p95_ms": 0.7345576283462869,
+          "latency_mean_ms": 0.724809522514599,
+          "output_tokens_per_s": 0.7405159106729633,
+          "requests_per_s": 0.7405159106729633,
+          "duration_s": 0.740515910672963
+        }
+      },
+      "ttft_change_pct": 0.4075501509126944,
+      "throughput_change_pct": -0.4131734256070163,
+      "latency_change_pct": 0.420298095251348
+    }
+  ],
+  "parity": {
+    "default/baseline": {
+      "comparisons": 2736,
+      "same_tokens": 2573
+    },
+    "default/vectorized": {
+      "comparisons": 3040,
+      "same_tokens": 2838
+    },
+    "eager_mixed/baseline": {
+      "comparisons": 2736,
+      "same_tokens": 2341
+    },
+    "eager_mixed/vectorized": {
+      "comparisons": 3040,
+      "same_tokens": 2737
+    }
+  },
+  "arms": [
+    {
+      "mode": "default",
+      "workload": "ragged_prefill",
+      "variant": "baseline",
+      "tag": "00-default-baseline",
+      "windows": 5,
+      "branch_calls": 60,
+      "branch_selected": 40,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 96.92038488628896,
+        "ttft_median_ms": 100.21210159175098,
+        "ttft_p95_ms": 111.67630495037884,
+        "latency_mean_ms": 224.63432393305993,
+        "output_tokens_per_s": 4531.823824992402,
+        "requests_per_s": 141.61949453101255,
+        "duration_s": 0.9038303690031171
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          94.36290181020013,
+          100.97492797831364
+        ],
+        "ttft_median_ms": [
+          95.94926855061203,
+          102.21727198222652
+        ],
+        "ttft_p95_ms": [
+          106.26448306720704,
+          116.06050503905863
+        ],
+        "latency_mean_ms": [
+          223.42511364149686,
+          228.7075660433402
+        ],
+        "output_tokens_per_s": [
+          4460.544056436438,
+          4568.168097479776
+        ],
+        "requests_per_s": [
+          139.3920017636387,
+          142.755253046243
+        ],
+        "duration_s": [
+          0.8966395090101287,
+          0.9182736339280382
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "uniform",
+      "variant": "baseline",
+      "tag": "00-default-baseline",
+      "windows": 5,
+      "branch_calls": 75,
+      "branch_selected": 0,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 131.348751958285,
+        "ttft_median_ms": 126.47286645369604,
+        "ttft_p95_ms": 187.2310061007738,
+        "latency_mean_ms": 305.77851124326116,
+        "output_tokens_per_s": 3336.9087103290826,
+        "requests_per_s": 104.27839719778383,
+        "duration_s": 0.9206125389318913
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          127.65370355797738,
+          136.11998216098678
+        ],
+        "ttft_median_ms": [
+          119.18566602980718,
+          132.80420855153352
+        ],
+        "ttft_p95_ms": [
+          180.60237797908485,
+          188.43343493063003
+        ],
+        "latency_mean_ms": [
+          300.66462658457266,
+          307.82894687581575
+        ],
+        "output_tokens_per_s": [
+          3315.1080374663215,
+          3393.9019176561533
+        ],
+        "requests_per_s": [
+          103.59712617082255,
+          106.05943492675479
+        ],
+        "duration_s": [
+          0.9051528519485146,
+          0.9266666320618242
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "decode_plus_prefill",
+      "variant": "baseline",
+      "tag": "00-default-baseline",
+      "windows": 5,
+      "branch_calls": 70,
+      "branch_selected": 20,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 98.57848991960054,
+        "ttft_median_ms": 115.70868251146749,
+        "ttft_p95_ms": 123.9824730437249,
+        "latency_mean_ms": 564.8906766262371,
+        "output_tokens_per_s": 5625.8045971168,
+        "requests_per_s": 54.93949801871875,
+        "duration_s": 1.456147268996574
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          96.52030087599996,
+          99.8188814817695
+        ],
+        "ttft_median_ms": [
+          113.5030064615421,
+          117.95405147131532
+        ],
+        "ttft_p95_ms": [
+          120.22129795514047,
+          129.7491389559582
+        ],
+        "latency_mean_ms": [
+          561.9525570509722,
+          569.0758254786488
+        ],
+        "output_tokens_per_s": [
+          5590.921222401928,
+          5668.513656737044
+        ],
+        "requests_per_s": [
+          54.59884006251883,
+          55.35657867907269
+        ],
+        "duration_s": [
+          1.445176018984057,
+          1.4652325930073857
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "ragged_prefill",
+      "variant": "vectorized",
+      "tag": "01-default-vectorized",
+      "windows": 5,
+      "branch_calls": 62,
+      "branch_selected": 40,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 94.62793752845755,
+        "ttft_median_ms": 96.39770694775507,
+        "ttft_p95_ms": 105.4668800206855,
+        "latency_mean_ms": 222.8921070409342,
+        "output_tokens_per_s": 4575.25364658677,
+        "requests_per_s": 142.97667645583655,
+        "duration_s": 0.8952509120572358
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          94.50616039157467,
+          98.14696655303123
+        ],
+        "ttft_median_ms": [
+          96.01333795581013,
+          104.97989907162264
+        ],
+        "ttft_p95_ms": [
+          105.33486399799585,
+          121.54388090129942
+        ],
+        "latency_mean_ms": [
+          222.2035611530373,
+          234.72661660161975
+        ],
+        "output_tokens_per_s": [
+          4346.0330162966575,
+          4588.950202661603
+        ],
+        "requests_per_s": [
+          135.81353175927055,
+          143.4046938331751
+        ],
+        "duration_s": [
+          0.8925788729684427,
+          0.9424686799757183
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "uniform",
+      "variant": "vectorized",
+      "tag": "01-default-vectorized",
+      "windows": 5,
+      "branch_calls": 76,
+      "branch_selected": 0,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 129.11648865459333,
+        "ttft_median_ms": 120.59799249982461,
+        "ttft_p95_ms": 181.9341389928013,
+        "latency_mean_ms": 302.7572203051629,
+        "output_tokens_per_s": 3369.1625821031553,
+        "requests_per_s": 105.2863306907236,
+        "duration_s": 0.9117992750834674
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          128.74282357491515,
+          138.4340932017949
+        ],
+        "ttft_median_ms": [
+          118.21822647470981,
+          139.1945059876889
+        ],
+        "ttft_p95_ms": [
+          180.1271989243105,
+          231.55663500074297
+        ],
+        "latency_mean_ms": [
+          302.3723645674181,
+          326.12633226259885
+        ],
+        "output_tokens_per_s": [
+          3130.2144668878177,
+          3373.2145088551715
+        ],
+        "requests_per_s": [
+          97.8192020902443,
+          105.41295340172411
+        ],
+        "duration_s": [
+          0.9107040159869939,
+          0.9814024030929431
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "decode_plus_prefill",
+      "variant": "vectorized",
+      "tag": "01-default-vectorized",
+      "windows": 5,
+      "branch_calls": 70,
+      "branch_selected": 20,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 96.37206986226374,
+        "ttft_median_ms": 114.70446898601949,
+        "ttft_p95_ms": 118.03699191659689,
+        "latency_mean_ms": 562.31039246195,
+        "output_tokens_per_s": 5671.821032449017,
+        "requests_per_s": 55.38887727000993,
+        "duration_s": 1.4443333019735292
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          94.67873060930287,
+          101.69399277656339
+        ],
+        "ttft_median_ms": [
+          112.81407752539963,
+          115.76695594703779
+        ],
+        "ttft_p95_ms": [
+          117.51468502916396,
+          122.03783600125462
+        ],
+        "latency_mean_ms": [
+          559.0698182684719,
+          575.9130347680184
+        ],
+        "output_tokens_per_s": [
+          5497.297983547693,
+          5703.595880030013
+        ],
+        "requests_per_s": [
+          53.68455062058294,
+          55.69917851591809
+        ],
+        "duration_s": [
+          1.4362868920434266,
+          1.4901866379659623
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "ragged_prefill",
+      "variant": "vectorized",
+      "tag": "02-default-vectorized",
+      "windows": 5,
+      "branch_calls": 60,
+      "branch_selected": 40,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 96.76956649309432,
+        "ttft_median_ms": 99.556956498418,
+        "ttft_p95_ms": 110.39716296363622,
+        "latency_mean_ms": 224.7335834799742,
+        "output_tokens_per_s": 4539.304113768994,
+        "requests_per_s": 141.85325355528107,
+        "duration_s": 0.9023409530054778
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          96.02135330533201,
+          98.63524961838266
+        ],
+        "ttft_median_ms": [
+          97.13589301100001,
+          101.82742349570617
+        ],
+        "ttft_p95_ms": [
+          107.22487897146493,
+          113.57921408489347
+        ],
+        "latency_mean_ms": [
+          223.85334937189327,
+          227.87763492124213
+        ],
+        "output_tokens_per_s": [
+          4479.282584650519,
+          4558.004844834827
+        ],
+        "requests_per_s": [
+          139.97758077032873,
+          142.43765140108835
+        ],
+        "duration_s": [
+          0.8986387990880758,
+          0.9144321490311995
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "uniform",
+      "variant": "vectorized",
+      "tag": "02-default-vectorized",
+      "windows": 5,
+      "branch_calls": 75,
+      "branch_selected": 0,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 129.21465114898942,
+        "ttft_median_ms": 120.68790546618402,
+        "ttft_p95_ms": 182.4861909262836,
+        "latency_mean_ms": 302.6978066494242,
+        "output_tokens_per_s": 3367.7857485852473,
+        "requests_per_s": 105.24330464328898,
+        "duration_s": 0.9121720410184935
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          126.77727777433272,
+          129.76891910633034
+        ],
+        "ttft_median_ms": [
+          117.16695554787293,
+          123.2237285003066
+        ],
+        "ttft_p95_ms": [
+          179.563203942962,
+          183.71415801811963
+        ],
+        "latency_mean_ms": [
+          300.2425028777604,
+          304.19093575619627
+        ],
+        "output_tokens_per_s": [
+          2823.242533268876,
+          3397.0194941630707
+        ],
+        "requests_per_s": [
+          88.22632916465237,
+          106.15685919259596
+        ],
+        "duration_s": [
+          0.9043221580795944,
+          1.0881105550797656
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "decode_plus_prefill",
+      "variant": "vectorized",
+      "tag": "02-default-vectorized",
+      "windows": 5,
+      "branch_calls": 70,
+      "branch_selected": 20,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 98.07146968814777,
+        "ttft_median_ms": 115.435702027753,
+        "ttft_p95_ms": 122.17402108944952,
+        "latency_mean_ms": 564.2364911211189,
+        "output_tokens_per_s": 5630.570508813558,
+        "requests_per_s": 54.986040125132405,
+        "duration_s": 1.454914735048078
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          96.67974916810635,
+          99.30045990040526
+        ],
+        "ttft_median_ms": [
+          114.23109850147739,
+          117.57073551416397
+        ],
+        "ttft_p95_ms": [
+          116.0081970738247,
+          125.07457507308573
+        ],
+        "latency_mean_ms": [
+          562.4636136955814,
+          565.9596422090544
+        ],
+        "output_tokens_per_s": [
+          5609.650233837616,
+          5654.911041891534
+        ],
+        "requests_per_s": [
+          54.781740564820474,
+          55.22374064347201
+        ],
+        "duration_s": [
+          1.4486523199593648,
+          1.4603406020905823
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "ragged_prefill",
+      "variant": "baseline",
+      "tag": "03-default-baseline",
+      "windows": 5,
+      "branch_calls": 61,
+      "branch_selected": 40,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 97.38839979581826,
+        "ttft_median_ms": 99.3598474888131,
+        "ttft_p95_ms": 109.0454839868471,
+        "latency_mean_ms": 226.2140414559326,
+        "output_tokens_per_s": 4507.676071309416,
+        "requests_per_s": 140.86487722841926,
+        "duration_s": 0.9086722149513662
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          93.29627845181676,
+          98.23458949631458
+        ],
+        "ttft_median_ms": [
+          94.72915600053966,
+          104.09245948540047
+        ],
+        "ttft_p95_ms": [
+          104.27916899789125,
+          121.13279197365046
+        ],
+        "latency_mean_ms": [
+          222.50599194285314,
+          229.07101404598507
+        ],
+        "output_tokens_per_s": [
+          4451.313184264767,
+          4578.765700646
+        ],
+        "requests_per_s": [
+          139.10353700827397,
+          143.0864281451875
+        ],
+        "duration_s": [
+          0.8945642270846292,
+          0.9201778959250078
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "uniform",
+      "variant": "baseline",
+      "tag": "03-default-baseline",
+      "windows": 5,
+      "branch_calls": 75,
+      "branch_selected": 0,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 131.49808119851514,
+        "ttft_median_ms": 122.62883601943031,
+        "ttft_p95_ms": 186.7114449851215,
+        "latency_mean_ms": 305.173792392452,
+        "output_tokens_per_s": 3342.5595809756496,
+        "requests_per_s": 104.45498690548905,
+        "duration_s": 0.9190561680588871
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          130.63349245324693,
+          133.6043046976556
+        ],
+        "ttft_median_ms": [
+          120.75298751005903,
+          126.59657251788303
+        ],
+        "ttft_p95_ms": [
+          182.55490891169757,
+          187.33347801025957
+        ],
+        "latency_mean_ms": [
+          304.8597244135938,
+          307.7604630355684
+        ],
+        "output_tokens_per_s": [
+          3312.1643980097347,
+          3343.8207285469184
+        ],
+        "requests_per_s": [
+          103.50513743780421,
+          104.4943977670912
+        ],
+        "duration_s": [
+          0.9187095389934257,
+          0.9274901939788833
+        ]
+      }
+    },
+    {
+      "mode": "default",
+      "workload": "decode_plus_prefill",
+      "variant": "baseline",
+      "tag": "03-default-baseline",
+      "windows": 5,
+      "branch_calls": 70,
+      "branch_selected": 20,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 98.48361618787749,
+        "ttft_median_ms": 117.24745103856549,
+        "ttft_p95_ms": 120.73826498817652,
+        "latency_mean_ms": 565.2413987350883,
+        "output_tokens_per_s": 5613.898872577762,
+        "requests_per_s": 54.8232311775172,
+        "duration_s": 1.459235405898653
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          97.17022299300879,
+          100.39421846013283
+        ],
+        "ttft_median_ms": [
+          113.89927304117009,
+          120.04280352266505
+        ],
+        "ttft_p95_ms": [
+          118.34404594264925,
+          121.27423798665404
+        ],
+        "latency_mean_ms": [
+          564.6283650785335,
+          567.7024685253855
+        ],
+        "output_tokens_per_s": [
+          5581.071768127826,
+          5637.969050537083
+        ],
+        "requests_per_s": [
+          54.5026539856233,
+          55.058291509151196
+        ],
+        "duration_s": [
+          1.4530054930364713,
+          1.4678184299264103
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "ragged_prefill",
+      "variant": "baseline",
+      "tag": "04-eager_mixed-baseline",
+      "windows": 5,
+      "branch_calls": 70,
+      "branch_selected": 53,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 88.21334564981953,
+        "ttft_median_ms": 93.90283050015569,
+        "ttft_p95_ms": 110.15536997001618,
+        "latency_mean_ms": 221.8033210710928,
+        "output_tokens_per_s": 4585.631993106002,
+        "requests_per_s": 143.30099978456255,
+        "duration_s": 0.8932247520424426
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          81.81766558755044,
+          93.82509628630942
+        ],
+        "ttft_median_ms": [
+          75.45999402645975,
+          100.51002446562052
+        ],
+        "ttft_p95_ms": [
+          108.73347998131067,
+          114.04974409379065
+        ],
+        "latency_mean_ms": [
+          220.47358960844576,
+          230.4617075360511
+        ],
+        "output_tokens_per_s": [
+          4417.746301014901,
+          4614.851475430363
+        ],
+        "requests_per_s": [
+          138.05457190671567,
+          144.21410860719885
+        ],
+        "duration_s": [
+          0.8875691930297762,
+          0.9271695839706808
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "uniform",
+      "variant": "baseline",
+      "tag": "04-eager_mixed-baseline",
+      "windows": 5,
+      "branch_calls": 75,
+      "branch_selected": 25,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 120.28442416461378,
+        "ttft_median_ms": 106.862060027197,
+        "ttft_p95_ms": 199.78270400315523,
+        "latency_mean_ms": 303.5389095324111,
+        "output_tokens_per_s": 3347.9955009247474,
+        "requests_per_s": 104.62485940389836,
+        "duration_s": 0.9175639570457861
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          119.64281345717609,
+          124.04239607106622
+        ],
+        "ttft_median_ms": [
+          106.66752647375688,
+          107.40814649034292
+        ],
+        "ttft_p95_ms": [
+          198.2337370282039,
+          204.927837010473
+        ],
+        "latency_mean_ms": [
+          302.9310656384041,
+          308.288491480198
+        ],
+        "output_tokens_per_s": [
+          3293.5720421069905,
+          3355.4517423150805
+        ],
+        "requests_per_s": [
+          102.92412631584345,
+          104.85786694734627
+        ],
+        "duration_s": [
+          0.9155250129988417,
+          0.932725916034542
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "decode_plus_prefill",
+      "variant": "baseline",
+      "tag": "04-eager_mixed-baseline",
+      "windows": 5,
+      "branch_calls": 70,
+      "branch_selected": 60,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 104.58437080087606,
+        "ttft_median_ms": 117.86863254383206,
+        "ttft_p95_ms": 128.55835200753063,
+        "latency_mean_ms": 570.3068617163808,
+        "output_tokens_per_s": 5531.933767633208,
+        "requests_per_s": 54.022790699543044,
+        "duration_s": 1.4808564860140905
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          104.46035839850083,
+          105.8186591064441
+        ],
+        "ttft_median_ms": [
+          117.49004403827712,
+          119.67908299993724
+        ],
+        "ttft_p95_ms": [
+          126.93514593411237,
+          131.2836300348863
+        ],
+        "latency_mean_ms": [
+          569.3333385279402,
+          572.9956346869585
+        ],
+        "output_tokens_per_s": [
+          5490.184361907938,
+          5548.599043014034
+        ],
+        "requests_per_s": [
+          53.61508165925721,
+          54.18553752943393
+        ],
+        "duration_s": [
+          1.476408718037419,
+          1.492117470013909
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "ragged_prefill",
+      "variant": "vectorized",
+      "tag": "05-eager_mixed-vectorized",
+      "windows": 5,
+      "branch_calls": 0,
+      "branch_selected": 0,
+      "counter_windows": 0,
+      "missing_counter_windows": 5,
+      "medians": {
+        "ttft_mean_ms": 95.09472083209403,
+        "ttft_median_ms": 94.53044453402981,
+        "ttft_p95_ms": 112.8579149954021,
+        "latency_mean_ms": 224.11160528827168,
+        "output_tokens_per_s": 4540.2944896789595,
+        "requests_per_s": 141.88420280246748,
+        "duration_s": 0.9021441250806674
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          88.92819421726017,
+          95.46623439837276
+        ],
+        "ttft_median_ms": [
+          92.33632049290463,
+          95.89414449874312
+        ],
+        "ttft_p95_ms": [
+          108.78976597450674,
+          122.0247409073636
+        ],
+        "latency_mean_ms": [
+          218.0255168777876,
+          228.2269500710754
+        ],
+        "output_tokens_per_s": [
+          4456.447291943472,
+          4675.278156008027
+        ],
+        "requests_per_s": [
+          139.2639778732335,
+          146.10244237525083
+        ],
+        "duration_s": [
+          0.8760976060293615,
+          0.9191177930915728
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "uniform",
+      "variant": "vectorized",
+      "tag": "05-eager_mixed-vectorized",
+      "windows": 5,
+      "branch_calls": 0,
+      "branch_selected": 0,
+      "counter_windows": 0,
+      "missing_counter_windows": 5,
+      "medians": {
+        "ttft_mean_ms": 121.6028182983185,
+        "ttft_median_ms": 107.54161147633567,
+        "ttft_p95_ms": 197.9870250215754,
+        "latency_mean_ms": 304.4621279174559,
+        "output_tokens_per_s": 3338.531306317858,
+        "requests_per_s": 104.32910332243306,
+        "duration_s": 0.9201651019975543
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          120.82478338197689,
+          128.7421524442228
+        ],
+        "ttft_median_ms": [
+          106.60860600182787,
+          125.9725849959068
+        ],
+        "ttft_p95_ms": [
+          197.72698904853314,
+          205.53824794478714
+        ],
+        "latency_mean_ms": [
+          304.1003728309685,
+          310.65895487578626
+        ],
+        "output_tokens_per_s": [
+          3271.7930922918845,
+          3342.1002030454865
+        ],
+        "requests_per_s": [
+          102.24353413412139,
+          104.44063134517145
+        ],
+        "duration_s": [
+          0.9191824940498918,
+          0.938934679958038
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "decode_plus_prefill",
+      "variant": "vectorized",
+      "tag": "05-eager_mixed-vectorized",
+      "windows": 5,
+      "branch_calls": 0,
+      "branch_selected": 0,
+      "counter_windows": 0,
+      "missing_counter_windows": 5,
+      "medians": {
+        "ttft_mean_ms": 106.93097178009339,
+        "ttft_median_ms": 120.0386865530163,
+        "ttft_p95_ms": 131.08161103446037,
+        "latency_mean_ms": 573.7258685825509,
+        "output_tokens_per_s": 5487.966368586638,
+        "requests_per_s": 53.593421568228884,
+        "duration_s": 1.4927205179119483
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          105.46516525064362,
+          108.51565081538865
+        ],
+        "ttft_median_ms": [
+          117.47238098178059,
+          120.88048103032634
+        ],
+        "ttft_p95_ms": [
+          129.95697697624564,
+          134.01061994954944
+        ],
+        "latency_mean_ms": [
+          572.3056496295612,
+          575.623385309882
+        ],
+        "output_tokens_per_s": [
+          5459.309883717034,
+          5513.895241861188
+        ],
+        "requests_per_s": [
+          53.31357308317416,
+          53.846633221300664
+        ],
+        "duration_s": [
+          1.4857010589912534,
+          1.5005559630226344
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "ragged_prefill",
+      "variant": "vectorized",
+      "tag": "06-eager_mixed-vectorized",
+      "windows": 5,
+      "branch_calls": 69,
+      "branch_selected": 52,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 90.1231137513605,
+        "ttft_median_ms": 93.19402452092618,
+        "ttft_p95_ms": 111.98131495621055,
+        "latency_mean_ms": 223.48735820196453,
+        "output_tokens_per_s": 4559.086117874567,
+        "requests_per_s": 142.47144118358023,
+        "duration_s": 0.8984256699914113
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          81.08498156889254,
+          94.59528598472389
+        ],
+        "ttft_median_ms": [
+          70.44691196642816,
+          95.38936597527936
+        ],
+        "ttft_p95_ms": [
+          109.88032491877675,
+          119.80338604189456
+        ],
+        "latency_mean_ms": [
+          220.37809282574017,
+          224.50401770493045
+        ],
+        "output_tokens_per_s": [
+          4533.257259976212,
+          4616.006900356697
+        ],
+        "requests_per_s": [
+          141.6642893742566,
+          144.25021563614678
+        ],
+        "duration_s": [
+          0.8873470270773396,
+          0.9035445740446448
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "uniform",
+      "variant": "vectorized",
+      "tag": "06-eager_mixed-vectorized",
+      "windows": 5,
+      "branch_calls": 75,
+      "branch_selected": 25,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 121.40738633752335,
+        "ttft_median_ms": 108.67409955244511,
+        "ttft_p95_ms": 199.4467149488628,
+        "latency_mean_ms": 306.6769249429247,
+        "output_tokens_per_s": 3313.9001496289084,
+        "requests_per_s": 103.55937967590339,
+        "duration_s": 0.9270043940050527
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          120.62792522313732,
+          129.75523065809588
+        ],
+        "ttft_median_ms": [
+          106.8620394798927,
+          125.06949598900974
+        ],
+        "ttft_p95_ms": [
+          197.76240398641676,
+          206.84532402083278
+        ],
+        "latency_mean_ms": [
+          304.57697841969394,
+          307.5525584778613
+        ],
+        "output_tokens_per_s": [
+          3301.4661779756525,
+          3334.5859814575247
+        ],
+        "requests_per_s": [
+          103.17081806173914,
+          104.20581192054765
+        ],
+        "duration_s": [
+          0.9212537979474291,
+          0.9304956750711426
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "decode_plus_prefill",
+      "variant": "vectorized",
+      "tag": "06-eager_mixed-vectorized",
+      "windows": 5,
+      "branch_calls": 70,
+      "branch_selected": 60,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 105.11001869890606,
+        "ttft_median_ms": 119.20507700415328,
+        "ttft_p95_ms": 128.6438120296225,
+        "latency_mean_ms": 571.7346405654098,
+        "output_tokens_per_s": 5520.381081004059,
+        "requests_per_s": 53.90997149418026,
+        "duration_s": 1.4839555240469053
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          103.79233771964209,
+          106.72213417710736
+        ],
+        "ttft_median_ms": [
+          117.03187698731199,
+          121.16122094448656
+        ],
+        "ttft_p95_ms": [
+          126.76560797262937,
+          129.2780680814758
+        ],
+        "latency_mean_ms": [
+          569.0798883748357,
+          574.2406681703869
+        ],
+        "output_tokens_per_s": [
+          5498.979844269722,
+          5554.704878004675
+        ],
+        "requests_per_s": [
+          53.7009750416965,
+          54.245164824264414
+        ],
+        "duration_s": [
+          1.474785822094418,
+          1.4897308649960905
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "ragged_prefill",
+      "variant": "baseline",
+      "tag": "07-eager_mixed-baseline",
+      "windows": 5,
+      "branch_calls": 69,
+      "branch_selected": 52,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 92.90957986104331,
+        "ttft_median_ms": 94.64336547534913,
+        "ttft_p95_ms": 113.35691891144961,
+        "latency_mean_ms": 223.36033917599707,
+        "output_tokens_per_s": 4554.1649572159,
+        "requests_per_s": 142.3176549129969,
+        "duration_s": 0.899396494962275
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          81.64327865415544,
+          96.01189058230375
+        ],
+        "ttft_median_ms": [
+          71.69085403438658,
+          97.49589598504826
+        ],
+        "ttft_p95_ms": [
+          108.43837901484221,
+          135.0445740390569
+        ],
+        "latency_mean_ms": [
+          220.33410595668101,
+          227.18477019861893
+        ],
+        "output_tokens_per_s": [
+          4480.347105326833,
+          4616.948806009514
+        ],
+        "requests_per_s": [
+          140.01084704146353,
+          144.2796501877973
+        ],
+        "duration_s": [
+          0.8871659990400076,
+          0.9142148819519207
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "uniform",
+      "variant": "baseline",
+      "tag": "07-eager_mixed-baseline",
+      "windows": 5,
+      "branch_calls": 75,
+      "branch_selected": 25,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 121.73941196184994,
+        "ttft_median_ms": 107.0852330303751,
+        "ttft_p95_ms": 197.69940699916333,
+        "latency_mean_ms": 305.04228814606904,
+        "output_tokens_per_s": 3332.0360702964635,
+        "requests_per_s": 104.12612719676449,
+        "duration_s": 0.9219588069245219
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          119.91483167488089,
+          132.7234879330111
+        ],
+        "ttft_median_ms": [
+          106.60725849447772,
+          137.5164475175552
+        ],
+        "ttft_p95_ms": [
+          196.90614298451692,
+          201.07726496644318
+        ],
+        "latency_mean_ms": [
+          303.2851309738665,
+          307.99630014128826
+        ],
+        "output_tokens_per_s": [
+          3300.5566000792687,
+          3352.1261469868477
+        ],
+        "requests_per_s": [
+          103.14239375247715,
+          104.75394209333899
+        ],
+        "duration_s": [
+          0.9164332919754088,
+          0.9307521040318534
+        ]
+      }
+    },
+    {
+      "mode": "eager_mixed",
+      "workload": "decode_plus_prefill",
+      "variant": "baseline",
+      "tag": "07-eager_mixed-baseline",
+      "windows": 5,
+      "branch_calls": 70,
+      "branch_selected": 60,
+      "counter_windows": 5,
+      "missing_counter_windows": 0,
+      "medians": {
+        "ttft_mean_ms": 105.96317137678852,
+        "ttft_median_ms": 119.37007046071813,
+        "ttft_p95_ms": 129.192658001557,
+        "latency_mean_ms": 573.4020468968083,
+        "output_tokens_per_s": 5508.459452434899,
+        "requests_per_s": 53.79354934018456,
+        "duration_s": 1.487167160026729
+      },
+      "window_ranges": {
+        "ttft_mean_ms": [
+          103.74506003427086,
+          107.69087060325546
+        ],
+        "ttft_median_ms": [
+          118.10687294928357,
+          120.60742051107809
+        ],
+        "ttft_p95_ms": [
+          126.41540402546525,
+          134.24827402923256
+        ],
+        "latency_mean_ms": [
+          568.6412622017087,
+          575.0274590682238
+        ],
+        "output_tokens_per_s": [
+          5476.493007051249,
+          5559.406682419022
+        ],
+        "requests_per_s": [
+          53.481377021984855,
+          54.291080882998266
+        ],
+        "duration_s": [
+          1.4735385389067233,
+          1.4958477970212698
+        ]
+      }
+    }
+  ],
+  "aggregation": "Median of five windows per fresh server, then mean across two servers per variant. A-B-B-A order per configuration. Requests within windows are not independent replicates."
+}

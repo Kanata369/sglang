@@ -1,0 +1,48 @@
+{
+  "measured_requests": 12160,
+  "measured_output_tokens": 614400,
+  "actual_prompt_lengths": {
+    "p64": [
+      46
+    ],
+    "p4096": [
+      4078
+    ],
+    "p32": [
+      20
+    ],
+    "p2048": [
+      2030
+    ],
+    "p512": [
+      494
+    ]
+  },
+  "missing_counter_server": "05-eager_mixed-vectorized",
+  "missing_counter_windows": 15,
+  "targeted_sensitivity_excluding_missing_counter_server": [
+    {
+      "workload": "decode_plus_prefill",
+      "tag": "06-eager_mixed-vectorized",
+      "ttft_change_pct": -0.15554908713971694,
+      "throughput_change_pct": 0.003341746373131116
+    },
+    {
+      "workload": "ragged_prefill",
+      "tag": "06-eager_mixed-vectorized",
+      "ttft_change_pct": -0.48403480987792014,
+      "throughput_change_pct": -0.23659950751976355
+    },
+    {
+      "workload": "uniform",
+      "tag": "06-eager_mixed-vectorized",
+      "ttft_change_pct": 0.3268010958101142,
+      "throughput_change_pct": -0.7819015734658485
+    }
+  ],
+  "resources": {
+    "pods": [],
+    "network_volumes": [],
+    "currentSpendPerHr": 0
+  }
+}

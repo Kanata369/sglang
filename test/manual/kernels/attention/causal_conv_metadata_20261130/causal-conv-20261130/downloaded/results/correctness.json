@@ -1,0 +1,650 @@
+[
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "fresh",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.00048828125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "fresh",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.00048828125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "fresh",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.00048828125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "fresh",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.00048828125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "continuation",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "continuation",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "continuation",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "continuation",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "mixed",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "mixed",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "mixed",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.00048828125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 2,
+    "mode": "mixed",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.00048828125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "fresh",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "fresh",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "fresh",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "fresh",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "continuation",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "continuation",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "continuation",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "continuation",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "mixed",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "mixed",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "mixed",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 3,
+    "mode": "mixed",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "fresh",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "fresh",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "fresh",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "fresh",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "continuation",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "continuation",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "continuation",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "continuation",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "mixed",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "mixed",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "mixed",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.float16",
+    "width": 4,
+    "mode": "mixed",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0009765625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "fresh",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "fresh",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "fresh",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "fresh",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "continuation",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "continuation",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "continuation",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "continuation",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "mixed",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.00390625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "mixed",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.00390625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "mixed",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.00390625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 2,
+    "mode": "mixed",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.00390625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "fresh",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "fresh",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "fresh",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "fresh",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "continuation",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "continuation",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "continuation",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "continuation",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "mixed",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "mixed",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "mixed",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 3,
+    "mode": "mixed",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "fresh",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "fresh",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "fresh",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "fresh",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "continuation",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.015625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "continuation",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.015625,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "continuation",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "continuation",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "mixed",
+    "pad": false,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "mixed",
+    "pad": false,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "mixed",
+    "pad": true,
+    "path": "rectangular",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "width": 4,
+    "mode": "mixed",
+    "pad": true,
+    "path": "compact",
+    "max_abs_error": 0.0078125,
+    "state_exact": true
+  }
+]

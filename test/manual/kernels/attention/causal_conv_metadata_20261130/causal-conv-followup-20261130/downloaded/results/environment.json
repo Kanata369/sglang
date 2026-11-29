@@ -1,0 +1,8 @@
+{
+  "torch": "2.9.1+cu128",
+  "triton": "3.5.1",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "source_commit": "f1016500efcd0f67f5be80ff87bdede6a4025447",
+  "scope": "Follow-up: validate GPU table-construction prototype and crossover.\n\nThis deliberately stays outside SGLang. The prototype preserves the existing\n4x selection rule and table layout. It is not a production patch: it specializes\non padded batch/chunk bounds and repeats O(batch) prefix work per request.\n"
+}

@@ -1,0 +1,17 @@
+/sgl-workspace/sglang/python/sglang/launch_server.py:56: UserWarning: 'python -m sglang.launch_server' is still supported, but 'sglang serve' is the recommended entrypoint.
+  Example: sglang serve --model-path <model> [options]
+  warnings.warn(
+[2026-11-29 20:37:59] muse_vr_plugin: sgl_compat engaged=False pid=2198 layout=main reason=no component enabled
+[2026-11-29 20:37:59] muse_vr_plugin: warp_redux_volatile engaged=False pid=2198 reason=the installed warp.cuh already carries the fix
+muse_vr_plugin: sgl_compat engaged=False pid=2272 layout=main reason=no component enabled
+muse_vr_plugin: warp_redux_volatile engaged=False pid=2272 reason=the installed warp.cuh already carries the fix
+[2026-11-29 20:38:13] muse_vr_plugin: sgl_compat engaged=False pid=2271 layout=main reason=no component enabled
+[2026-11-29 20:38:13] muse_vr_plugin: warp_redux_volatile engaged=False pid=2271 reason=the installed warp.cuh already carries the fix
+[2026-11-29 20:38:15 PID2271] using attn output gate!
+Multi-thread loading shards:   0% Completed | 0/1 [00:00<?, ?it/s]Multi-thread loading shards: 100% Completed | 1/1 [00:00<00:00,  4.17it/s]Multi-thread loading shards: 100% Completed | 1/1 [00:00<00:00,  4.16it/s]
+  0%|          | 0/8 [00:00<?, ?it/s]Capturing batches (bs=32 avail_mem=18.92 GB):   0%|          | 0/8 [00:00<?, ?it/s]Capturing batches (bs=32 avail_mem=18.92 GB):  12%|█▎        | 1/8 [00:00<00:03,  1.76it/s]Capturing batches (bs=24 avail_mem=18.85 GB):  12%|█▎        | 1/8 [00:00<00:03,  1.76it/s]Capturing batches (bs=16 avail_mem=18.82 GB):  12%|█▎        | 1/8 [00:00<00:03,  1.76it/s]Capturing batches (bs=16 avail_mem=18.82 GB):  38%|███▊      | 3/8 [00:00<00:00,  5.23it/s]Capturing batches (bs=12 avail_mem=18.82 GB):  38%|███▊      | 3/8 [00:00<00:00,  5.23it/s]Capturing batches (bs=8 avail_mem=18.80 GB):  38%|███▊      | 3/8 [00:00<00:00,  5.23it/s] Capturing batches (bs=4 avail_mem=18.80 GB):  38%|███▊      | 3/8 [00:00<00:00,  5.23it/s]Capturing batches (bs=4 avail_mem=18.80 GB):  75%|███████▌  | 6/8 [00:00<00:00, 10.19it/s]Capturing batches (bs=2 avail_mem=18.78 GB):  75%|███████▌  | 6/8 [00:00<00:00, 10.19it/s]Capturing batches (bs=1 avail_mem=18.77 GB):  75%|███████▌  | 6/8 [00:00<00:00, 10.19it/s]Capturing batches (bs=1 avail_mem=18.77 GB): 100%|██████████| 8/8 [00:00<00:00, 12.26it/s]Capturing batches (bs=1 avail_mem=18.77 GB): 100%|██████████| 8/8 [00:00<00:00,  8.77it/s]
+[2026-11-29 20:38:22] Endpoint '/get_server_info' is deprecated and will be removed in a future version. Please use '/server_info' instead.
+[2026-11-29 20:38:44] SIGTERM received. signum=None frame=None. Draining requests and shutting down...
+[2026-11-29 20:38:44] Subprocess detokenizer (pid=2272) crashed with exit code -15. Triggering SIGQUIT for cleanup...
+[2026-11-29 20:38:44] SIGQUIT received. signum=None, frame=None. It usually means one child failed.
+[2026-11-29 20:38:49] No live scheduler processes found; skipping py-spy and CUDA coredump.

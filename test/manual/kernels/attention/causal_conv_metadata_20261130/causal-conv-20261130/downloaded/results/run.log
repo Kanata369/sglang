@@ -1,0 +1,20 @@
+/usr/local/lib/python3.12/dist-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+19:43:49 Environment: NVIDIA GeForce RTX 4090, torch 2.9.1+cu128, triton 3.5.1
+19:43:56 Correctness passed: 72 path cases, output/reference + entire state cache
+19:43:56 total=2048 batch=8 dim=4096 uniform: ratio=1.0, metadata={'host_median_us': 2.1500000000000004, 'completed_median_us': 8.594999999999999, 'selected': False}, GPU hot rect/compact=19.46/20.48 us
+19:43:56 total=2048 batch=8 dim=4096 moderate: ratio=4.5, metadata={'host_median_us': 107.4575, 'completed_median_us': 121.773, 'selected': True}, GPU hot rect/compact=21.50/20.46 us
+19:43:57 total=2048 batch=8 dim=4096 skewed: ratio=7.8, metadata={'host_median_us': 107.048, 'completed_median_us': 119.418, 'selected': True}, GPU hot rect/compact=26.51/20.48 us
+19:43:57 total=2048 batch=32 dim=4096 uniform: ratio=1.0, metadata={'host_median_us': 3.26, 'completed_median_us': 10.415, 'selected': False}, GPU hot rect/compact=20.48/20.48 us
+19:43:57 total=2048 batch=32 dim=4096 moderate: ratio=16.5, metadata={'host_median_us': 107.72800000000001, 'completed_median_us': 124.018, 'selected': True}, GPU hot rect/compact=43.01/19.46 us
+19:43:57 total=2048 batch=32 dim=4096 skewed: ratio=28.5, metadata={'host_median_us': 114.60300000000001, 'completed_median_us': 126.37899999999999, 'selected': True}, GPU hot rect/compact=69.63/19.46 us
+19:43:57 total=8192 batch=32 dim=4096 uniform: ratio=1.0, metadata={'host_median_us': 3.835, 'completed_median_us': 11.18, 'selected': False}, GPU hot rect/compact=159.74/159.74 us
+19:43:57 total=8192 batch=32 dim=4096 moderate: ratio=16.5, metadata={'host_median_us': 349.899, 'completed_median_us': 366.1895, 'selected': True}, GPU hot rect/compact=159.74/160.80 us
+19:43:57 total=8192 batch=32 dim=4096 skewed: ratio=31.1, metadata={'host_median_us': 361.35, 'completed_median_us': 376.85, 'selected': True}, GPU hot rect/compact=257.98/160.77 us
+19:43:57 total=8192 batch=128 dim=4096 uniform: ratio=1.0, metadata={'host_median_us': 8.93, 'completed_median_us': 16.4155, 'selected': False}, GPU hot rect/compact=165.41/165.89 us
+19:43:57 total=8192 batch=128 dim=4096 moderate: ratio=64.5, metadata={'host_median_us': 342.6445, 'completed_median_us': 354.9895, 'selected': True}, GPU hot rect/compact=515.02/164.86 us
+19:43:58 total=8192 batch=128 dim=4096 skewed: ratio=113.7, metadata={'host_median_us': 400.286, 'completed_median_us': 414.831, 'selected': True}, GPU hot rect/compact=995.33/166.88 us
+19:43:59 total=2048 batch=32 dim=8192 uniform: ratio=1.0, metadata={'host_median_us': 3.38, 'completed_median_us': 11.3, 'selected': False}, GPU hot rect/compact=30.72/30.72 us
+19:43:59 total=2048 batch=32 dim=8192 moderate: ratio=16.5, metadata={'host_median_us': 110.543, 'completed_median_us': 123.11850000000001, 'selected': True}, GPU hot rect/compact=72.75/29.74 us
+19:43:59 total=2048 batch=32 dim=8192 skewed: ratio=28.5, metadata={'host_median_us': 120.143, 'completed_median_us': 132.5385, 'selected': True}, GPU hot rect/compact=132.10/30.72 us
+19:43:59 Experiment complete
