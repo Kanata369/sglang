@@ -2,6 +2,7 @@ import time
 from typing import Optional, Tuple, Union
 
 import msgspec
+import numpy as np
 import torch
 
 from sglang.kernels.ops.attention.linear.fused_gdn_gating import fused_gdn_gating
@@ -1016,14 +1017,17 @@ class GDNAttnBackend(MambaAttnBackendBase):
 
         # Build once per forward for all GDN layers. A rectangular launch on a
         # mixed batch otherwise schedules every decode row for the longest prefill.
-        pairs = [
-            (seq, block)
-            for seq, count in enumerate(block_counts)
-            for block in range(count)
-        ]
-        metadata.conv_block_table = torch.tensor(
-            pairs, dtype=torch.int32, device="cpu", pin_memory=is_pin_memory_available()
-        ).to(self.device, non_blocking=True)
+        counts = np.asarray(block_counts, dtype=np.int64)
+        num_blocks = int(counts.sum())
+        pairs = np.empty((num_blocks, 2), dtype=np.int32)
+        pairs[:, 0] = np.repeat(np.arange(len(counts), dtype=np.int32), counts)
+        pairs[:, 1] = np.arange(num_blocks, dtype=np.int32) - np.repeat(
+            np.cumsum(counts) - counts, counts
+        )
+        host_table = torch.from_numpy(pairs)
+        if is_pin_memory_available():
+            host_table = host_table.pin_memory()
+        metadata.conv_block_table = host_table.to(self.device, non_blocking=True)
 
     def _init_target_verify_qkv_routing(self, forward_batch: ForwardBatch) -> None:
         # CUDA-graph metadata leaves mode and draft count at their defaults.
