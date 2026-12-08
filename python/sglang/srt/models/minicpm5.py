@@ -74,6 +74,9 @@ _is_hip = is_hip()
 _is_npu = is_npu()
 _use_aiter = use_aiter()
 
+if _is_cuda:
+    from sglang.kernels.ops.elementwise.elementwise import fused_sigmoid_mul
+
 if _is_npu:
     from sglang.srt.hardware_backend.npu.utils import (
         process_shared_expert,
@@ -163,6 +166,8 @@ class MiniCPM5Attention(nn.Module):
             return hidden_states
 
         qkv, _ = self.qkv_proj(hidden_states)
+        # FP16 sigmoid can round differently between torch and Triton.
+        use_fused_gate = _is_cuda and qkv.dtype == torch.bfloat16
         gate = None
         if self.use_gated_attention:
             q_gate, k, v = qkv.split(
@@ -171,14 +176,21 @@ class MiniCPM5Attention(nn.Module):
             q, gate = q_gate.unflatten(-1, (self.num_heads, 2 * self.head_dim)).chunk(
                 2, dim=-1
             )
-            q, gate = q.flatten(-2), gate.flatten(-2)
+            q = q.flatten(-2)
+            if not use_fused_gate:
+                gate = gate.flatten(-2)
         else:
             q, k, v = qkv.split((self.q_size, self.kv_size, self.kv_size), dim=-1)
 
         q, k = self.rotary_emb(positions, q, k)
         output = self.attn(q, k, v, forward_batch)
         if gate is not None:
-            output = output * torch.sigmoid(gate)
+            if use_fused_gate:
+                output = fused_sigmoid_mul(
+                    output, gate, inplace=False, round_sigmoid=True
+                )
+            else:
+                output = output * torch.sigmoid(gate)
         output, _ = self.o_proj(output)
         return output
 
