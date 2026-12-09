@@ -6,6 +6,7 @@ import torch
 from sglang.test.ci.ci_register import register_amd_ci, register_cuda_ci
 
 register_cuda_ci(est_time=4, stage="base-b-kernel-unit", runner_config="1-gpu-small")
+# backend-specific: HIP must compile and execute the Triton gate kernel.
 register_amd_ci(est_time=4, stage="base-a-jit-kernel-unit", runner_config="amd")
 
 DEVICE = "cuda"
@@ -107,6 +108,32 @@ def test_sigmoid_gate_mul_head_strided_gate_round_sigmoid_is_bit_exact():
     ref = x * torch.sigmoid(gate.reshape(num_tokens, -1))
     out = fused_sigmoid_mul(x.clone(), gate, inplace=True, round_sigmoid=True)
     assert torch.equal(out, ref)
+
+
+@pytest.mark.skipif(torch.version.hip is not None, reason="MiniCPM5 fuses only on CUDA")
+@pytest.mark.parametrize("tp_size", [1, 2, 4, 32])
+@pytest.mark.parametrize("num_tokens", [1, 32, 1024])
+def test_sigmoid_gate_mul_minicpm5_packed_qkv_is_bit_exact(tp_size, num_tokens):
+    """Gate addressing must retain both interleaved Q and trailing KV row gaps."""
+    from sglang.kernels.ops.elementwise.elementwise import fused_sigmoid_mul
+
+    torch.manual_seed(0)
+    num_heads, num_kv_heads, head_dim = 32 // tp_size, max(1, 2 // tp_size), 128
+    q_size, kv_size = num_heads * head_dim, num_kv_heads * head_dim
+    qkv = torch.randn(
+        num_tokens, 2 * q_size + 2 * kv_size, dtype=torch.bfloat16, device=DEVICE
+    )
+    q_gate, _, _ = qkv.split((2 * q_size, kv_size, kv_size), dim=-1)
+    _, gate = q_gate.unflatten(-1, (num_heads, 2 * head_dim)).chunk(2, dim=-1)
+    x = torch.randn(num_tokens, q_size, dtype=torch.bfloat16, device=DEVICE)
+    x_before, qkv_before = x.clone(), qkv.clone()
+
+    ref = x * torch.sigmoid(gate.flatten(-2))
+    out = fused_sigmoid_mul(x, gate, inplace=False, round_sigmoid=True)
+
+    assert torch.equal(out, ref)
+    assert torch.equal(x, x_before)
+    assert torch.equal(qkv, qkv_before)
 
 
 if __name__ == "__main__":
