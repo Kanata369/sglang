@@ -299,7 +299,7 @@ class DecodeCudaGraphRunner(BaseCudaGraphRunner):
     num_prefilled_input_skips = 0
     # SGLANG_OPT_SKIP_GLUED_REPLAY_VIEW, read in __init__.
     _skip_glued_replay_view = False
-    # Set in __init__ under a MAX_LEN DP gather (see _set_dp_real_rows).
+    # MAX_LEN DP gather or one compact verify slot (see _set_dp_real_rows).
     dp_real_rows: Optional[torch.Tensor] = None
 
     def __init__(
@@ -881,6 +881,18 @@ class DecodeCudaGraphRunner(BaseCudaGraphRunner):
         self._captured_ragged_layouts[num_tokens] = layout
         return layout
 
+    def _capture_moe_real_rows(self, ragged_layout) -> Optional[torch.Tensor]:
+        if ragged_layout is None or not getattr(
+            self.model_runner.model, "supports_ragged_moe_padding", False
+        ):
+            return self.dp_real_rows
+
+        # An unsharded compact verify is one slot with a live prefix. Use
+        # the router's per-slot mask so it also drops fused shared routes.
+        if self.dp_real_rows is None:
+            self.dp_real_rows = torch.empty(1, dtype=torch.int32, device=self.device)
+        return self.dp_real_rows.fill_(ragged_layout.graph_num_tokens)
+
     def _stage_ragged_verify_layout(self, ragged_layout, graph_size_key: int) -> None:
         # Without this refresh every replay reuses the capture-time synthetic
         # verify_lens / qo_indptr and mis-slices the packed q rows.
@@ -1260,7 +1272,7 @@ class DecodeCudaGraphRunner(BaseCudaGraphRunner):
             num_token_non_padded=(
                 buffers.num_token_non_padded if enable_num_token_non_padded() else None
             ),
-            dp_real_rows_gpu=self.dp_real_rows,
+            dp_real_rows_gpu=self._capture_moe_real_rows(capture_ragged_verify_layout),
             attn_tp_sequence_sharded=attn_tp_sharded,
             global_forward_mode=self.capture_forward_mode,
             lora_ids=lora_ids,
@@ -1651,11 +1663,18 @@ class DecodeCudaGraphRunner(BaseCudaGraphRunner):
             buf.fill_(raw_num_token)
 
     def _set_dp_real_rows(self, forward_batch: ForwardBatch) -> None:
+        if self.dp_real_rows is None:
+            return
+        if self.ragged_verify_mode:
+            # The staged attention layout can include dummy requests. Only
+            # the original indptr bounds the live tokens in the graph tier.
+            self.dp_real_rows.copy_(
+                forward_batch.ragged_verify_layout.qo_indptr_device[-1:]
+            )
+            return
         # Each DP rank owns one bs-row slot of the gathered MoE input, and its
         # first rows are real. Outside prepare_mlp_sync_batch (which the graph
         # path skips), global_num_tokens_gpu still holds those per-rank counts.
-        if self.dp_real_rows is None:
-            return
         counts = forward_batch.global_num_tokens_gpu
         if counts is None or counts.shape != self.dp_real_rows.shape:
             self.dp_real_rows.fill_(torch.iinfo(torch.int64).max)

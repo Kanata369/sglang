@@ -748,9 +748,8 @@ class ForwardBatch(ForwardBatchDeepSeekMHAMixin):
     global_num_token_non_padded: Optional[torch.Tensor] = None  # scalar, GLOBAL
     global_num_token_non_padded_cpu: int = None  # host int, GLOBAL
     num_token_non_padded: Optional[torch.Tensor] = None  # scalar, LOCAL (derived)
-    # Real rows per DP rank (int64 [attn_dp_size]) when the MoE input is a
-    # MAX_LEN decode DP gather whose padding rows routing skips; None otherwise.
-    # See _dp_tp_moe_skips_pad_rows.
+    # Live prefix lengths of equal-sized MoE input slots. A MAX_LEN decode
+    # gather has one slot per DP rank; unsharded compact verify has one slot.
     dp_real_rows_gpu: Optional[torch.Tensor] = None
 
     # Whether this forward's sequence is sharded across the attn-TP group (SP on)
@@ -1531,8 +1530,7 @@ class ForwardBatch(ForwardBatchDeepSeekMHAMixin):
         )
 
     def moe_dp_real_rows(self) -> Optional[torch.Tensor]:
-        """Real rows per DP rank of a MAX_LEN DP-gathered MoE input, so routing
-        sends the padding rows to no expert; None for any other input layout."""
+        """Live rows per MoE input slot, or None when routing needs no slot mask."""
         return self.dp_real_rows_gpu
 
     def moe_num_token_non_padded(self) -> Optional[torch.Tensor]:

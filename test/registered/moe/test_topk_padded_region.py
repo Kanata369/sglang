@@ -551,19 +551,25 @@ class TestDpPadRows(CustomTestCase):
 
     @unittest.skipIf(_IS_HIP, "DP padding suppression requires CUDA routing")
     def test_glm_router_masks_in_its_launch(self):
-        # GLM-5.3-Flash's router (288 experts, top-8 plus one fused shared slot,
-        # sigmoid) takes the warp router with or without DP counts: real rows
-        # match the call without counts bit for bit, and no mask runs outside
-        # the router launch.
-        self._publish_dummy_config()
-        num_experts = 288
         counts = torch.tensor([1, 0, 3, 2], device=self.DEVICE, dtype=torch.int64)
-        num_rows = 3 * counts.numel()
+        self._check_fused_slot_mask(288, 8, 12, counts)
+
+    @unittest.skipIf(
+        _IS_HIP, "Compact verify padding suppression requires CUDA routing"
+    )
+    def test_minicpm5_ragged_verify_masks_shared_and_routed_experts(self):
+        counts = torch.tensor([15], device=self.DEVICE, dtype=torch.int32)
+        self._check_fused_slot_mask(160, 16, 16, counts)
+
+    def _check_fused_slot_mask(self, num_experts, top_k, num_rows, counts):
+        # Real rows match the unmasked call bit for bit. The router masks
+        # all columns, including the shared expert, without a separate launch.
+        self._publish_dummy_config()
         live = _dp_live_rows(num_rows, counts)
         x = torch.randn(num_rows, 256, device=self.DEVICE, dtype=torch.bfloat16)
         logits = torch.randn(num_rows, num_experts, device=self.DEVICE)
         config = TopKConfig(
-            top_k=8 + 1,
+            top_k=top_k + 1,
             use_grouped_topk=True,
             num_expert_group=1,
             topk_group=1,

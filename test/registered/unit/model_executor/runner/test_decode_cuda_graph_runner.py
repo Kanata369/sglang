@@ -224,6 +224,45 @@ class TestAttentionVariantSizes(CustomTestCase):
 class TestRaggedVerifyLayoutPerTier(CustomTestCase):
     """Every graph variant of a token tier must replay the staged live layout."""
 
+    def test_moe_count_tracks_live_prefix_across_tiers(self):
+        from sglang.srt.speculative.ragged_verify import RaggedVerifyLayout
+
+        runner = DecodeCudaGraphRunner.__new__(DecodeCudaGraphRunner)
+        runner.device = "cpu"
+        runner.ragged_verify_mode = True
+        runner.max_bs = 4
+        runner.captured_req_width = 8
+        runner.capture_num_tokens = [8, 16]
+        runner._captured_ragged_layouts = {}
+        runner.model_runner = SimpleNamespace(model=SimpleNamespace())
+        layout = runner._capture_ragged_verify_layout(8)
+        self.assertIsNone(runner._capture_moe_real_rows(layout))
+        runner.model_runner.model.supports_ragged_moe_padding = True
+        self.assertIsNone(runner._capture_moe_real_rows(None))
+        captured = {}
+        for tier in runner.capture_num_tokens:
+            layout = runner._capture_ragged_verify_layout(tier)
+            captured[tier] = runner._capture_moe_real_rows(layout)
+            self.assertEqual(captured[tier].tolist(), [tier])
+
+        # Both tiers have four capture slots. Dummy requests may fill the
+        # attention layout, but must never count as real rows for routing.
+        for tier, lens in (
+            (16, [2, 2, 8, 3]),
+            (8, [6]),
+            (16, [2, 3]),
+            (8, [8]),
+            (16, [3, 3, 2, 8]),
+        ):
+            with self.subTest(tier=tier, lens=lens):
+                live = RaggedVerifyLayout.from_verify_lens_device(
+                    verify_lens=torch.tensor(lens, dtype=torch.int32),
+                    graph_num_tokens=tier,
+                )
+                runner._stage_ragged_verify_layout(live, tier)
+                runner._set_dp_real_rows(SimpleNamespace(ragged_verify_layout=live))
+                self.assertEqual(captured[tier].tolist(), [sum(lens)])
+
     def test_replay_stages_layout_of_every_variant(self):
         import torch
 

@@ -573,6 +573,20 @@ class MiniCPM5ForCausalLM(nn.Module):
         self.logits_processor = LogitsProcessor(config)
         self.capture_aux_hidden_states = False
 
+    @property
+    def supports_ragged_moe_padding(self) -> bool:
+        # The unsharded Triton path accepts -1 routes, including shared slots.
+        if not (_is_cuda and self.tp_size == 1 and get_moe_a2a_backend().is_none()):
+            return False
+        backends = [
+            layer.experts.runner_backend
+            for layer in self.model.modules()
+            if isinstance(layer, MiniCPM5Moe)
+        ]
+        return bool(backends) and all(
+            backend is not None and backend.is_triton() for backend in backends
+        )
+
     @classmethod
     def num_fusable_shared_experts(cls, hf_config) -> int:
         return int(hf_config.n_shared_experts == 1)
